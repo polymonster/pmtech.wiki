@@ -1,4 +1,4 @@
-pmtech has a build pipeline mostly written in python to build assets and configure projects. It can be invoked as follows:
+pmtech has a build pipeline to build assets and configure projects. It can be invoked as follows:
 
 ```console
 pmtech/pmbuild -help
