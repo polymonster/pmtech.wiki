@@ -9,7 +9,7 @@ cd pmtech
 
 Build the examples:
 
-macOS with Xcode
+macOS with Xcode.
 ```shell
 cd examples
 ../pmbuild -all
@@ -17,7 +17,7 @@ cd build/osx
 open examples.xcworkspace
 ```
 
-macOS / linux from the command line
+macOS / linux from the command line.
 ```shell
 cd examples
 ../pmbuild -all -ide gmake
@@ -25,7 +25,7 @@ cd build/osx
 make config=release
 ```
 
-Windows from a git bash, MinGW or Cygwin terminal
+Windows from a MinGW, Cygwin or git bash terminal.
 ```shell
 cd examples
 ../pmbuild -all
@@ -33,7 +33,7 @@ cd build/win32
 open examples.sln
 ```
 
-Windows from cmd prompt
+Windows from cmd prompt.
 ```shell
 cd examples
 ../build.bat
