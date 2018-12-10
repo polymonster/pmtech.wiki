@@ -1,0 +1,1 @@
+pmtech uses premake5 as a meta build system to generate ide specific projects, solutions or make files. 
