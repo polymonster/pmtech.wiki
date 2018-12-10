@@ -1,5 +1,3 @@
-#Getting Started
-
 Clone:
 
 ```shell
@@ -37,12 +35,14 @@ open examples.sln
 
 Windows from cmd prompt
 ```shell
+cd examples
 ../build.bat
 ```
 
 Note for windows users, if you see this message during the build:
 ```shell
->"Cannot find 'vcvarsall.exe'"
->"Please enter the full path to the vc2017 installation directory containing vcvarsall.exe"
+"Cannot find 'vcvarsall.exe'"
+"Please enter the full path to the vc2017 installation directory containing vcvarsall.exe"
 ```
 
+You must have visual studio 2017 installed, and paste the directory containing the vcvarsall.exe into the command prompt, you only need to do this the first time you build.
