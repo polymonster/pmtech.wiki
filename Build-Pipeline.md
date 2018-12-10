@@ -25,6 +25,10 @@ commandline arguments:
 ```
 For best results add the pmtech root directory to your path so you can call pmbuild from anywhere.
 
+```shell
+pmbuild -all -platform ios
+```
+
 Projects can be configured through a json config file to locate assets and directories:
 
 ```json
