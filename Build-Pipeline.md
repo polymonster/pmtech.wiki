@@ -1,0 +1,37 @@
+pmtech has a build pipeline mostly written in python to build assets and configure projects. It can be invoked as follows:
+
+```shell
+pmtech/pmbuild -help
+--------------------------------------------------------------------------------
+pmtech build -------------------------------------------------------------------
+--------------------------------------------------------------------------------
+run with no arguments for prompted input
+commandline arguments:
+    -all <build all>
+    -code - <generate projects and workspaces>
+    -shaders - <generate shaders and compile binaries>
+    -models - <make binary mesh and animation files>
+    -textures - <compress textures and generate mips>
+    -audio - <compress and convert audio to platorm format>
+    -fonts - <copy fonts to data directory>
+    -configs - <copy json configs to data directory>
+    -scenes - <copy scene files to data directory>
+    -platform <osx, win32, ios, linux, android>
+    -ide <xcode4, vs2015, v2017, gmake, android-studio>
+    -clean <clean build, bin and temp dirs>
+    -renderer <dx11, opengl>
+    -toolset <gcc, clang, msc>
+--------------------------------------------------------------------------------
+```
+For best results add the pmtech root directory to your path so you can call pmbuild from anywhere.
+
+Projects can be configured through a json config file to locate assets and directories:
+
+```json
+{
+    "pmtech_dir": "..",
+    "textures_dir": "assets/textures",
+    "models_dir": "assets/mesh",
+    "vcvarsall_dir": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Community\\VC\\Auxiliary\\Build"
+}
+```  
