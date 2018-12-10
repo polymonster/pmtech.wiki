@@ -1,18 +1,48 @@
-Welcome to the pmtech wiki!
+#Getting Started
 
-Building the examples:
+Clone:
 
-macOS for Xcode
+```shell
+git clone https://github.com/polymonster/pmtech.git
+git submodule init
+git submodule update
+cd pmtech
+```
 
+Build the examples:
+
+macOS with Xcode
 ```shell
 cd examples
 ../pmbuild -all
-# Xcode workspace will be located in pmtech/examples/build/osx
+cd build/osx
+open examples.xcworkspace
 ```
 
-macOS linux from command line
+macOS / linux from the command line
+```shell
+cd examples
+../pmbuild -all -ide gmake
+cd build/osx
+make config=release
+```
+
+Windows from a git bash, MinGW or Cygwin terminal
 ```shell
 cd examples
 ../pmbuild -all
-# Xcode workspace will be located in pmtech/examples/build/osx
+cd build/win32
+open examples.sln
 ```
+
+Windows from cmd prompt
+```shell
+../build.bat
+```
+
+Note for windows users, if you see this message during the build:
+```shell
+>"Cannot find 'vcvarsall.exe'"
+>"Please enter the full path to the vc2017 installation directory containing vcvarsall.exe"
+```
+
