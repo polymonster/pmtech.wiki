@@ -1,6 +1,6 @@
 pmtech has a build pipeline to build assets and configure projects. It can be invoked as follows:
 
-```console
+```
 pmtech/pmbuild -help
 --------------------------------------------------------------------------------
 pmtech build -------------------------------------------------------------------
