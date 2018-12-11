@@ -1,4 +1,6 @@
-pmtech has a build pipeline to build assets and configure projects. It can be invoked as follows:
+pmtech has a build pipeline to build assets and configure projects. It uses NVTT to build textures and premake5 to generate projects, the rest of the pipeline is written in python which also brings all of the build jobs together in a nice cross platform way.
+
+It can be invoked as follows:
 
 ```
 pmtech/pmbuild -help
