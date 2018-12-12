@@ -25,7 +25,7 @@ cd build/osx
 make config=release
 ```
 
-Windows from a MinGW, Cygwin or git bash terminal.
+Windows from a MinGW, Cygwin terminal.
 ```shell
 cd examples
 ../pmbuild -all
