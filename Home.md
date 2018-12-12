@@ -1,1 +1,1 @@
-Welcome to the pmtech wiki!
+pmtech is a lightweight code base with powerful features that can be used for games and real-time graphics applications. This project focuses on data-oriented and multithreaded systems with minimalistic c-style api's and a strong emphasis on performance.
