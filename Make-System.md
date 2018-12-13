@@ -23,7 +23,6 @@ dofile "pmtech/tools/premake/app_template.lua"
 solution "my solution"
 	location ("build/" .. platform_dir ) 
 	configurations { "Debug", "Release" }
-	startproject "empty_project"
 	buildoptions { build_cmd }
 	linkoptions { link_cmd }
 	
