@@ -1,0 +1,1 @@
+pmtech has continuous integration via travis and appveyor. You can check the status of the builds here.
