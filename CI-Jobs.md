@@ -2,7 +2,7 @@ pmtech has continuous integration via travis and appveyor. You can check the sta
 
 [![linux][1]][4] Linux / GCC.    
 [![mac][2]][4] macOS / Clang.  
-[![glsl][3]][4]  shaders / glsl.
+[![glsl][3]][4]  shaders / glsl.  
 [![win32][5]][7] Windows / vs2017.    
 [![hlsl][6]][7]  shaders / hlsl.  
 
