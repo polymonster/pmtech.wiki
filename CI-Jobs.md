@@ -1,8 +1,10 @@
 pmtech has continuous integration via travis and appveyor. You can check the status of the builds here:
 
-Linux gcc [![linux][1]][4]  
-macOS clang [![mac][2]][4]  
-shaders glsl [![glsl][3]][4]  
+[![linux][1]][4] Linux / GCC
+[![mac][2]][4] macOS / Clang
+[![win32][2]][4] Windows / vs2017
+[![glsl][3]][4]  shaders / glsl
+[![hlsl][3]][4]  shaders / hlsl
 
 [1]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/1
 [2]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/2
