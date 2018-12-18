@@ -1,4 +1,4 @@
-Clone:
+## Clone:
 
 ```shell
 git clone https://github.com/polymonster/pmtech.git
@@ -7,9 +7,9 @@ git submodule update
 cd pmtech
 ```
 
-Build the examples:
+## Build the examples:
 
-macOS with Xcode.
+### macOS with Xcode.
 ```shell
 cd examples
 ../pmbuild -all
@@ -17,7 +17,7 @@ cd build/osx
 open examples.xcworkspace
 ```
 
-macOS / linux from the command line.
+### macOS / linux from the command line.
 ```shell
 cd examples
 ../pmbuild -all -ide gmake
@@ -25,7 +25,7 @@ cd build/osx
 make config=release
 ```
 
-Windows from a MinGW, Cygwin terminal.
+### Windows from a MinGW, Cygwin terminal.
 ```shell
 cd examples
 ../pmbuild -all
@@ -33,13 +33,13 @@ cd build/win32
 open examples.sln
 ```
 
-Windows from cmd prompt.
+### Windows from cmd prompt.
 ```shell
 cd examples
 ../build.bat
 ```
 
-Note for windows users, if you see this message during the build:
+**Note for windows users, if you see this message during the build:**
 ```shell
 "Cannot find 'vcvarsall.exe'"
 "Please enter the full path to the vc2017 installation directory containing vcvarsall.exe"
