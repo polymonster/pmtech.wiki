@@ -1,7 +1,7 @@
 ## Windows
 
-[vs2017](https://visualstudio.microsoft.com/vs/).  
-[python3](https://www.python.org/downloads/windows/).  
+[vs2017](https://visualstudio.microsoft.com/vs/)  
+[python3](https://www.python.org/downloads/windows/)  
 
 ## macOS
 
