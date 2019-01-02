@@ -21,7 +21,7 @@ commandline arguments:
     -platform <osx, win32, ios, linux, android>
     -ide <xcode4, vs2015, v2017, gmake, android-studio>
     -clean <clean build, bin and temp dirs>
-    -renderer <dx11, opengl>
+    -renderer <dx11, opengl, metal>
     -toolset <gcc, clang, msc>
 --------------------------------------------------------------------------------
 ```
