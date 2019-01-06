@@ -9,7 +9,7 @@ cd pmtech
 
 ## Build the examples:
 
-### macOS with Xcode.
+### MacOS with Xcode.
 ```shell
 cd examples
 ../pmbuild -all
@@ -46,3 +46,19 @@ cd examples
 ```
 
 You must have visual studio 2017 installed, and paste the directory containing the vcvarsall.exe into the command prompt, you only need to do this the first time you build.
+
+### iOS on MacOS
+```shell
+cd examples
+../pmbuild -all -platform iOS
+cd build/ios
+open examples.xcworkspace
+```
+
+### android on MacOS or win32 from a MinGW terminal
+```shell
+cd examples
+../pmbuild -all -ide android-studio
+cd build/android
+open in android studio
+```
