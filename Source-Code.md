@@ -29,6 +29,6 @@ pen library contains platform specific code and abstractions for the following:
 - [timer](https://github.com/polymonster/pmtech/blob/master/source/pen/include/timer.h)
 - [threads](https://github.com/polymonster/pmtech/blob/master/source/pen/include/threads.h)
 
-
-
 put contains platform agnostic code using the abstractions provided by pen, it contains the following modules:
+- [camera](https://github.com/polymonster/pmtech/blob/master/source/put/source/camera.h)
+- [pmfx](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
