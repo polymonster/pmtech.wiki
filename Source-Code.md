@@ -9,6 +9,7 @@ Header files keep nice clean minimal procedural interfaces and cpp files hide th
 - Minimise dependencies in headers with forward declarations.
 - Hide implementation in cpp files, move as much as possible inside single compilation unit.
 - Prefer pure functions.
+- Multithreaded systems using command buffers to communicate.
 
 ### Navigating the source
 
