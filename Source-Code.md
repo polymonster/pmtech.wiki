@@ -30,5 +30,11 @@ pen library contains platform specific code and abstractions for the following:
 - [threads](https://github.com/polymonster/pmtech/blob/master/source/pen/include/threads.h)
 
 put contains platform agnostic code using the abstractions provided by pen, it contains the following modules:
+- [audio](https://github.com/polymonster/pmtech/blob/master/source/put/source/camera.h)
 - [camera](https://github.com/polymonster/pmtech/blob/master/source/put/source/camera.h)
+- [debug_render](https://github.com/polymonster/pmtech/blob/master/source/put/source/debug_render.h)
+- [dev_ui](https://github.com/polymonster/pmtech/blob/master/source/put/source/dev_ui.h)
+- [loader](https://github.com/polymonster/pmtech/blob/master/source/put/source/loader.h)
 - [pmfx](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
+- [physics](https://github.com/polymonster/pmtech/blob/master/source/put/source/physics.h)
+- [volume_generator](https://github.com/polymonster/pmtech/blob/master/source/put/source/volume_generator.h)
