@@ -55,7 +55,7 @@ cd build/ios
 open examples.xcworkspace
 ```
 
-### android on MacOS or win32 from a MinGW terminal
+### Android on MacOS or win32 from a MinGW terminal
 ```shell
 cd examples
 ../pmbuild -all -ide android-studio
