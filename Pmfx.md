@@ -1,12 +1,6 @@
-The entity component system (ecs) and pmfx and the 2 most notable and powerful features of pmtech, they can be used together to provide users with high level rapid data-driven development and provide fast low level performance.
-
-### Entity Component System
-
-The ecs is a data-oriented structure of arrays system for updating and rendering entities. It stores all entity components in contiguous arrays of memory and processes components sequentially to provided maximum theoretical throughput for data and instruction caches.
-
 ### Pmfx
 
-Pmfx is a high level shader system and data driven renderer. It uses HLSL as a basis for the shader language and extends HLSL to add techniques, permutations and shader parameters which can be configured using json. Pmfx can be user to render ecs entities through **scene view renderers** and the rendering pipeline can also be configured using json config files.
+Pmfx is a high level shader system and data driven renderer. It uses HLSL as a basis for the shader language and extends HLSL to add techniques, permutations and shader parameters which can be configured using json. Pmfx can be user to render ecs entities through **scene view renderers** and the rendering pipeline can also be configured using json config files. Pmfx is used to drive the lower level pen::renderer and can be used in conjunction with the entity component system (ecs) to provide a simple and rapid high-level interface coupled with excellent low-level perfomance.
 
 #### Shaders
 
