@@ -158,28 +158,7 @@ Uses vertex stream out (d3d) or transform feedback (opengl) to demonstrate how t
 
 [![Renderer](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/pmfx-renderer.gif)](https://github.com/polymonster/pmtech/blob/master/examples/code/pmfx_renderer/pmfx_renderer_demo.cpp)
 
-#### .jsn render configs
-This sample shows how the pmfx renderer and entity component system can be configured and driven by config files. A less strict json syntax is used (.jsn) which does not require quotes around keys or values. 
-
 The sample can render entities in the component entity system with 100 lights in forward, deferred or z-prepass render mode (I plan to add fwd+, clustered and other methods here too). The entity component scene is rendered via a scene view renderer and all render state is defined in config files, configs can include one another and views can be inherited making the system very powerful to create different rendering strategies with minimal amounts of code duplication. 
-
-At startup render functions and cameras need to be registered with pmfx, so they can be accessed in the configs, the main scene is a render function and also there is a render function to draw light volumes for deferred rendering. Scene views will setup render state for each pass, but render functions are free to modify render state themselves.
-
-Views are collected together into view sets and a single view set is enabled at one time. A view set for a game or program may look like this:
-
-- render shadow maps
-- render main scene into gbuffer
-- render light volumes and apply shadow maps
-- render debug lines 
-
-You can setup multiple view sets and switch between them in real time, it may be useful for example to switch between a game mode and edit mode, or potentially a game might want to switch between forward and deferred rendering depending on the environment.
-
-#### .pmfx shaders
-Shaders are setup in .pmfx files, they consist of HLSL like syntax with a few modifications, multiple vertex and pixel shaders can be defined in a single file and a block of strict compliant json called the pmfx block is used to define techniques and permutations and shader constants. Shader code is auto generated for HLSL, GLSL and metal though the build_pmfx.py script and can be invoked through pmbuild -shaders.
-
-- A technique is a combination of vertex and pixel shaders with shader constants and textures/
-- A permutation is a pre-compile time if statement (if:) which will generate a unique shader removing the branches.
-- Shader constants are automatically enumerated in the dev ui for easy tweaking.
 
 ### Data Driven Post Processing
 
@@ -191,31 +170,22 @@ Shaders are setup in .pmfx files, they consist of HLSL like syntax with a few mo
 
 [![Post Processing](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/post-pro.gif)](https://github.com/polymonster/pmtech/blob/master/examples/code/post_processing/post_processing.cpp)
 
-#### Post process sets and chains
-The post processing sample builds upon the systems explained in the data driven renderer example. Post processes are treated as views and can be chained together inside a post process set to create complex post processing effects. Post process sets consist of a chain of post processes and a set of parameters.
-
-- A chain is a set of post processes.
-- A post process is a set of views. For example bloom would consist of:
-    - High pass filter
-    - Downsample
-    - Blur Horizontal
-    - Blur Vertical
-    - Repeat for wider blooms
-- Post process parameters are .pmfx shader constants.
-
-Users do not need to worry about "ping-ponging" to different read and write buffers simply reading and writing to a render target in a config file is enough, the pmfx system will work out render target dependencies and allocate the minimum number of auxiliary targets for the effects required.
-
-A UI is automatically created to make creating and editing post processes simple and easy, it can save out the resulting .jsn config file with post process sets, chains and parameters all setup ready to be loaded.
+The post processing sample builds upon the systems explained in the data driven renderer example using pmfx. It renders some repeated Menger sponges and gradient background in a pixel shader through ray marching. Post process layers of bloom depth of field, colour correction and CRT effect create the final image.
 
 ### Dynamic Cubemap
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/dynamic-cubemap.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/dynamic_cubemap/dynamic_cubemap.cpp)
 
+Uses pmfx to quickly setup multiple render passes of a scene into the faces of a 2 Cubemap textures. The dynamic Cubemap textures are then applied to spheres which move around the scene, the camera for the Cubemap rendering is positioned at the centre of each sphere.
+
 ### Signed Distance Field Shadows 
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/sdf-shadow.gif" width="1280" />](https://www.youtube.com/watch?v=369cPinAhdo)
+
+This sample uses a pre-calculated 3D signed distance field (level-set) which was generated from triangular meshes that are placed in the scene. The volume texture was generated in pmtech editor. The 3D texture is stored and loaded in DDS format and then ray marched during forward rendering for each point light. It demonstrates how static scenes can be dynamicaly lit by point lights with complex shadows due to the benefits of ray marching.
 
 ### Subsurface Scattering
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/sss.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/sss/sss.cpp)
 
+Demonstrates and implementation of the seperable sub surface scattering technique, once again pmfx is used to configure the scene simply and easily. A pass is used to generate a shadow map for the head, the head is then rendered with forward lighting and light transmittance is performed on the mesh using the shadow map to detect thickness. Finally a post process pass is used for light reflectance which uses a wide Gaussian distribution.
 
 
 
