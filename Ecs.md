@@ -2,7 +2,9 @@ The entity component system (ecs) is a data-oriented structure of arrays system 
 
 ### Critical Path
 
-Ecs is designed with the critical path in mind, which is frame by frame looping over and updating of large numbers of entities. Entities are stored in linear memory and indices are used to access components stored in arrays to be as minimal and fast as possible. The entities array is looped over many times to maintain good instruction cache performance. In the best case every entity having every component no loop would be wasted and the data and instruction cache misses would be minimal.
+Ecs is designed with the critical path in mind, which is frame by frame looping over and updating of large numbers of entities. Entity components are stored in linear memory arrays and indices are used to access to be as minimal and fast as possible. The entities array stores a mask of which components an entity contains, and the component array may looped over many times per frame to maintain good instruction cache performance. 
+
+In the best case every entity having every component no loop would be wasted and the data and instruction cache misses would be minimal.
 
 ```c++
 for (u32 n = 0; n < scene->num_entities; ++n)
