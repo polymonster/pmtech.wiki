@@ -1,6 +1,8 @@
 The entity component system (ecs) is a data-oriented structure of arrays system for updating and rendering entities. It stores all entity components in contiguous arrays of memory and processes components sequentially to provide predictable memory access and instruction uses so the compiler and cpu can work to achieve maximum theoretical throughput.
 
-It is designed with the common use case in mind, which is frame by frame updating of large numbers of entities. Entities are store in linear memory and indices are used to access components for minimal cost to access entity components. The entities array is looped over many times to maintain good instruction cache performance. In the best case every entity having every component no loop would be wasted and the data and instruction cache misses would be minimal.
+### Critical Path
+
+Ecs is designed with the critical path in mind, which is frame by frame looping over and updating of large numbers of entities. Entities are stored in linear memory and indices are used to access components stored in arrays to be as minimal and fast as possible. The entities array is looped over many times to maintain good instruction cache performance. In the best case every entity having every component no loop would be wasted and the data and instruction cache misses would be minimal.
 
 ```c++
 for (u32 n = 0; n < scene->num_entities; ++n)
@@ -17,6 +19,18 @@ If we have the case where no entities had a component the cost of the loop is st
 
 Performance could be increased by sorting the entities and having ranges of entities that can be skipped over, but this has not yet been considered because performance has been fine so far and such optimisations might be application specific.
 
+The basic order of operations happening each frame built into ecs is as follows:
+
+- Take a local transform (translation, quaternion rotation, scale) and generate a local matrix.
+- Multiply entities local matrix by their parents world matrix to generate entity world matrix.
+- Transform AABB extents define by min and max by world matrix to get world AABB per entity.
+- Reverse update child to parent to grow parent extents to contain their children.
+- Update cbuffer for per-entity draw call which contains world matrix, inverse world matrix and user specified data such as colour.
+- Take all light entities and pack into light buffer.
+- Take all lights with shadow maps and generate shadow matrices.
+
+### Hierarchies
+
 To keep memory linear and the hierarchy flat, children must be stored in an array index greater than their parents, this means when we do matrix multiplication for transformation hierarchies the parent world matrix would have been calculated before the child. The parent index of a child is stored in another array called parents.
 
 ```c++
@@ -30,6 +44,8 @@ for (u32 n = 0; n < scene->num_entities; ++n)
         scene->world_matrices[n] = scene->world_matrices[parent] * scene->local_matrices[n];
 }
 ```
+
+### Advanced operations
 
 Due to the nature of these constraints moving entities, parenting entities is a more complex operation both to write code and also performance wise. But this is ok because these kinds of operations should be once in a while operations and not happening all the time, so we are happy to pay the price when needed. The ecs api provides utility functions to help:
 
@@ -50,3 +66,23 @@ u32  get_new_entity(ecs_scene* scene);  // allocates a new entity at the next in
 void get_new_entities_contiguous(ecs_scene* scene, s32 num, s32& start, s32& end); // finds contiguous space o(n)
 void get_new_entities_append(ecs_scene* scene, s32 num, s32& start, s32& end);     // appends them on the end o(1)
 ```
+
+### Generic access to entity components
+
+Due to the nature of some operations such as copying entity components, accessing them in a literal manner can become tiresome and a lot of work. All component arrays can also be accessed as a generic component array which stores the size of the type and a pointer to the array. This makes it easy to perform bulk operations such as undo and redo in the editor, saving and loading, copying entities and so on.
+
+```c++
+for (u32 i = 0; i < scene->num_components; ++i)
+{
+    generic_cmp_array& cmp = scene->get_component_array(i);
+    memcpy(cmp[dst], cmp[src], cmp.size);
+}
+```
+
+During such operations care must be taken because an entity component may contain references to other resources such as render buffers or physics resources, these things need may need to be fixed up manually but the common case for plain data is simple to just memcpy.
+
+
+### Saving / Loading
+
+As mentioned in the previous section we can perform bulk operations simply by memcpy to write data, the same happens during saving and loading. The entire entity scene is saved out into memory with only strings such as names having to be written out in a special way so they can be read back. When loading a scene rendering resources and physics resources must be recreated but all the required information to do so is stored in entity components during save.
+
