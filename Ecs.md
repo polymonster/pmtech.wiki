@@ -17,7 +17,7 @@ for (u32 n = 0; n < scene->num_entities; ++n)
 }
 ```
 
-If we have the case where no entities had a component the cost of the loop is still minimal because we iterate over the entities array which is linear memory. In the case of a large scene 65k entities the cost to loop and check an entity flag is 50us.
+If we have the case where no entities had a component the cost of the loop is still minimal because we iterate over the entities array which is data cache friendly linear memory access. In the case of a large scene 65k entities the cost to loop and check an entity flag is 50us.
 
 Performance could be increased by sorting the entities and having ranges of entities that can be skipped over, but this has not yet been considered because performance has been fine so far and such optimisations might be application specific.
 
@@ -87,4 +87,3 @@ During such operations care must be taken because an entity component may contai
 ### Saving / Loading
 
 As mentioned in the previous section we can perform bulk operations simply by memcpy to write data, the same happens during saving and loading. The entire entity scene is saved out into memory with only strings such as names having to be written out in a special way so they can be read back. When loading a scene rendering resources and physics resources must be recreated but all the required information to do so is stored in entity components during save.
-
