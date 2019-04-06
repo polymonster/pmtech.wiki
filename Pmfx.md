@@ -79,7 +79,7 @@ Multiple shaders can exisit within the same file, a json object is used to speci
 
 Constants defined inside a technique block can be accessed in vs or ps with an "m_" prefix. So for the above example to access albedo you would use m_albedo, much like member variable declaration style some people like to use in c++. Technique shader constants will be automatically enumerated in pmtech editor material section and the defaults, widget and other parameters can be specified also through json.
 
-[pmfx material](https://github.com/polymonster/polymonster.github.io/raw/master/assets/wiki/pmfx-material.png)
+[![pmfx material]](https://github.com/polymonster/polymonster.github.io/raw/master/assets/wiki/pmfx-material.png)
 
 Vertex stream out / transform feedback can be utilised on any shader by simply setting "stream_out" to "true". The Vertex Stream Out sample shows how vertex stream out can render a large number of skinned meshes through instancing but only skin the mesh once per frame.
 
