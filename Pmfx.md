@@ -242,4 +242,4 @@ Users do not need to worry about "ping-ponging" to different read and write buff
 
 A UI is automatically created to make creating and editing post processes simple and easy, it can save out the resulting .jsn config file with post process sets, chains and parameters all setup ready to be loaded.
 
-[![pmfx pp](https://github.com/polymonster/polymonster.github.io/raw/master/assets/wiki/pmfx-pp.png)]
+![pmfx pp](https://github.com/polymonster/polymonster.github.io/raw/master/assets/wiki/pmfx-pp.png)]
