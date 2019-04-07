@@ -96,7 +96,7 @@ Introduces shader hot loading for shader-toy like real time shader editing, it a
 
 ![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rigid-body-primitives.gif)
 
-Shows how to create and add rigid body primitives through the pmtech entity component system.
+Shows how to create and add rigid body primitives through the pmtech entity component system. Press (T) or click the hand icon on the tool bar to enter physics picking mode, you can click to grab physics objects and move them.
 
 ### Physics Constraints
 
@@ -104,7 +104,7 @@ Shows how to create and add rigid body primitives through the pmtech entity comp
 
 ![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/constraints.gif)
 
-Shows you how to attach point to point, hinge and 6 degrees of freedom constraints to rigid bodies.
+Shows you how to attach point to point, hinge and 6 degrees of freedom constraints to rigid bodies. Press (T) or click the hand icon on the tool bar to enter physics picking mode, you can click to grab physics objects and move them.
 
 ### Complex Rigid Bodies
 
@@ -117,6 +117,8 @@ This sample introduces more complex rigid bodies:
 - Convex hull rigid body - Generated from triangle list.
 - Concave triangle mesh rigid body - Allowed only for static objects.
 - Compound rigid body - Dynamic concave shapes can be created from a collection of convex bodies.
+
+Press (T) or click the hand icon on the tool bar to enter physics picking mode, you can click to grab physics objects and move them.
 
 ### Volume Texture
 
@@ -223,7 +225,6 @@ Demonstrates and implementation of the seperable sub surface scattering techniqu
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/tourus.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/entities/entities.cpp)
 
 The entities demo demonstrates how the entity component system can handle large number of entity updates and renders them multiple times into 4 shadow maps with a main pass using forward lighting. Similar to the instancing demo the tourus is made of 64k cubes which all individually rotate but are rendered as instances.
-
 
 
 
