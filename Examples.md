@@ -207,7 +207,7 @@ This sample uses a pre-calculated 3D signed distance field (level-set) which was
 
 #### Source
 - [sss.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/sss/sss.cpp)
-- [sss.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/sss.jsn)
+- [sss_demo.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/sss_demo.jsn)
 - [post_process.jsn](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
 - [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 
