@@ -195,11 +195,22 @@ The post processing sample builds upon the systems explained in the data driven 
 Uses pmfx to quickly setup multiple render passes of a scene into the faces of a 2 Cubemap textures. The dynamic Cubemap textures are then applied to spheres which move around the scene, the camera for the Cubemap rendering is positioned at the centre of each sphere.
 
 ### Signed Distance Field Shadows 
+
+#### Source
+- [sdf_shadow.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/sdf_shadow/sdf_shadow.cpp)
+
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/sdf-shadow.gif" width="1280" />](https://www.youtube.com/watch?v=369cPinAhdo)
 
 This sample uses a pre-calculated 3D signed distance field (level-set) which was generated from triangular meshes that are placed in the scene. The volume texture was generated in pmtech editor. The 3D texture is stored and loaded in DDS format and then ray marched during forward rendering for each point light. It demonstrates how static scenes can be dynamicaly lit by point lights with complex shadows due to the benefits of ray marching.
 
 ### Subsurface Scattering
+
+#### Source
+- [sss.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/sss/sss.cpp)
+- [sss.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/sss.jsn)
+- [post_process.jsn](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
+- [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
+
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/sss.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/sss/sss.cpp)
 
 Demonstrates and implementation of the seperable sub surface scattering technique, once again pmfx is used to configure the scene simply and easily. A pass is used to generate a shadow map for the head, the head is then rendered with forward lighting and light transmittance is performed on the mesh using the shadow map to detect thickness. Finally a post process pass is used for light reflectance which uses a wide Gaussian distribution.
@@ -209,7 +220,6 @@ Demonstrates and implementation of the seperable sub surface scattering techniqu
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/tourus.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/entities/entities.cpp)
 
 The entities demo demonstrates how the entity component system can handle large number of entity updates and renders them multiple times into 4 shadow maps with a main pass using forward lighting. Similar to the instancing demo the tourus is made of 64k cubes which all individually rotate but are rendered as instances.
-
 
 
 
