@@ -7,9 +7,11 @@ And some examples of shaders (.pmfx) and render configs (.jsn):
 - [common.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/common.jsn)
 - [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 
+For more reference take a look at the examples, many of them use pmfx shaders and jsn configs.
+
 #### Shaders
 
-HLSL shader model 4 and 5 can be used to write shaders, GLSL and metal shaders are automatically generated using the build script build_pmfx.py. You can build shaders for a target platform as follows:
+HLSL shader model 4 and 5 can be used to write shaders, GLSL and metal shaders are automatically generated using the build script [build_pmfx.py](https://github.com/polymonster/pmtech/blob/master/tools/build_scripts/build_shaders.py). You can build shaders for a target platform as follows:
 
 ```bash
 pmbuild -shaders
@@ -17,7 +19,7 @@ pmbuild -shaders
 
 Building shaders will generate a platform specific shader, run this through the platform shader compile pipeline to get errors, and generate an info file containing reflection information and other metadata.
 
-Simple syntax differences between languages are handled via macros in _shader_macros.h. More complex differences and handled through code generation. There are some slight differences to regular HLSL to take note of when handling textures:
+Simple syntax differences between languages are handled via macros in [_shader_macros.h](https://github.com/polymonster/pmtech/blob/master/tools/build_scripts/_shader_macros.h). More complex differences and handled through code generation. There are some slight differences to regular HLSL to take note of when handling textures:
 
 ```c++
 declare_texture_samplers
@@ -131,7 +133,7 @@ Permutation combinations will be automatically generated with the shader name an
 
 ### Renderer
 
-pmfx renderer can be configured using json config files to define render pipleine state and make draw calls through a mechanism called a view. A view specifies a render function to be dispatched into a render target with a specified pipeline state. Note that it is possible to use an un-strict json variant without the need for quotes around keys, for this reason pmfx render configs have a .jsn extension.
+pmfx renderer can be configured using json config files to define render pipleine state and make draw calls through a mechanism called a scene view. A scene view specifies a render function to be dispatched into a render target with a specified pipeline state. Note that it is possible to use an un-strict json variant without the need for quotes around keys, for this reason pmfx render configs have a .jsn extension.
 
 ### Render States
 
@@ -194,7 +196,7 @@ u32 sampler_state = pmfx::get_render_state(PEN_HASH("wrap_linear"), pmfx::RS_SAM
 
 #### Views
 
-Render states are collected into views, views can inherit one another by using inherit: view_name
+Render states are collected into scene views, scene views can inherit one another by using inherit: view_name
 
 ```c
 main_view:
@@ -219,7 +221,7 @@ main_view:
 },
 ```
 
-At startup render functions and cameras need to be registered with pmfx, so they can be accessed in the config files, ecs scenes have a render functions which draw any geometry entites and also to draw light volumes for deferred rendering. Scene views will setup render state for each pass, but render functions are free to modify render state themselves.
+At startup scene view functions and cameras need to be registered with pmfx, so they can be accessed in the config files, ecs scenes have a render functions which draw any geometry entites and also to draw light volumes for deferred rendering. Scene views will setup render state for each pass, but render functions are free to modify render state themselves.
 
 Views are collected together into view sets and a single view set is enabled at one time. A view set for a game or program may look like this:
 
