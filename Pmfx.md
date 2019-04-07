@@ -1,11 +1,11 @@
 Pmfx is a high level shader system and data driven renderer. It uses HLSL as a basis for the shader language and extends HLSL to add techniques, permutations and shader parameters which can be configured using json. Pmfx can be user to render ecs entities through **scene view renderers** and the rendering pipeline can also be configured using json config files. Pmfx is used to drive the lower level pen::renderer and can be used in conjunction with the entity component system (ecs) to provide a simple and rapid high-level interface coupled with excellent low-level performance.
 
 For full api reference take a look at the source:
-[pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
+- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
 
 And some examples of shaders (.pmfx) and render configs (.jsn):
-[common.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/common.jsn)
-[forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
+- [common.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/common.jsn)
+- [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 
 #### Shaders
 
