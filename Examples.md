@@ -110,7 +110,7 @@ Shows you how to attach point to point, hinge and 6 degrees of freedom constrain
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/complex_rigid_bodies/complex_rigid_bodies.cpp)
 
-![Complex Rigid Bodies](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/complex-rb.gif).
+![Complex Rigid Bodies](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/complex-rb.gif)
 
 This sample introduces more complex rigid bodies:
 
