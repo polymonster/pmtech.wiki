@@ -94,7 +94,7 @@ Introduces shader hot loading for shader-toy like real time shader editing, it a
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/rigid_body_primitives/rigid_body_primitives.cpp)
 
-![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rigid-body-primitives.gif).
+![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rigid-body-primitives.gif)
 
 Shows how to create and add rigid body primitives through the pmtech entity component system.
 
@@ -102,7 +102,7 @@ Shows how to create and add rigid body primitives through the pmtech entity comp
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/physics_constraints/physics_constraints.cpp)
 
-![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/constraints.gif).
+![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/constraints.gif)
 
 Shows you how to attach point to point, hinge and 6 degrees of freedom constraints to rigid bodies.
 
