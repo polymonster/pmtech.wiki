@@ -19,7 +19,7 @@ pmbuild -shaders
 
 Building shaders will generate a platform specific shader, run this through the platform shader compile pipeline to get errors, and generate an info file containing reflection information and other metadata.
 
-Simple syntax differences between languages are handled via macros in [_shader_macros.h](https://github.com/polymonster/pmtech/blob/master/tools/build_scripts/_shader_macros.h). More complex differences and handled through code generation. There are some slight differences to regular HLSL to take note of when handling textures:
+Simple syntax differences between languages are handled via macros in [_shader_macros.h](https://github.com/polymonster/pmtech/blob/master/tools/_shader_macros.h). More complex differences and handled through code generation. There are some slight differences to regular HLSL to take note of when handling textures:
 
 ```c++
 declare_texture_samplers
