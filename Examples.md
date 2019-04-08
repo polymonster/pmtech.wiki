@@ -177,7 +177,7 @@ The sample can render entities in the component entity system with 100 lights in
 ### Data Driven Post Processing
 
 #### Source
-- [post_process.jsn](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
+- [post_process.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
 - [pp_demo.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/pp_demo.jsn)
 - [post_processing.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/post_processing/post_processing.cpp)
 - [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
