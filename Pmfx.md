@@ -1,4 +1,4 @@
-Pmfx is a high level shader system and data driven renderer. It uses HLSL as a basis for the shader language and extends HLSL to add techniques, permutations and shader parameters which can be configured using json. Pmfx can be user to render ecs entities through **scene view renderers** and the rendering pipeline can also be configured using json config files. Pmfx is used to drive the lower level pen::renderer and can be used in conjunction with the entity component system (ecs) to provide a simple and rapid high-level interface coupled with excellent low-level performance.
+Pmfx is a high level shader system and data driven renderer. It uses HLSL as a basis for the shader language and extends HLSL to add techniques, permutations and shader parameters which can be configured using json. Pmfx can be user to render ecs entities through **scene view renderers** and the rendering pipeline can also be configured using json config files. Pmfx is used to drive the lower level [pen::renderer](https://github.com/polymonster/pmtech/blob/master/source/pen/include/renderer.h) and can be used in conjunction with the entity component system (ecs) to provide a simple and rapid high-level interface coupled with excellent low-level performance.
 
 For full api reference take a look at the source:
 - [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
@@ -11,7 +11,7 @@ For more reference take a look at the examples, many of them use pmfx shaders an
 
 #### Shaders
 
-HLSL shader model 4 and 5 can be used to write shaders, GLSL and metal shaders are automatically generated using the build script [build_pmfx.py](https://github.com/polymonster/pmtech/blob/master/tools/build_scripts/build_shaders.py). You can build shaders for a target platform as follows:
+HLSL shader model 4 and 5 can be used to write shaders, GLSL and metal shaders are automatically generated using the build script [build_pmfx.py](https://github.com/polymonster/pmtech/blob/master/tools/build_scripts/build_pmfx.py). You can build shaders for a target platform as follows:
 
 ```bash
 pmbuild -shaders
