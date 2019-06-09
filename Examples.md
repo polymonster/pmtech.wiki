@@ -84,6 +84,14 @@ Renders some cube meshes with different raster states: back-face, front-face and
 
 Very basic sample to test stencil buffer, the back buffer stencil value is cleared to 0x22 and then a draw called is made using stencil test equal to ref 0x22. This will simply test the stencil buffer can be cleared and tested against.
 
+### Render Target Mip Maps
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
+
+![Stencil Buffer](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/render-target-mip-maps.png)
+
+Renders a simple scene into a render target and automatically generates mip maps for the render target. Uses glGenerateMipMap, mtlblitcommandencoder and GenerateMips (D3D11).
+
 ### Play Sound
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/play_sound/play_sound.cpp)
@@ -252,5 +260,4 @@ The entities demo demonstrates how the entity component system can handle large 
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/area-lights.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/area_lights/area_lights.cpp)
 
 This is an implementation of area lights with linearly transformed cosines. It adds the ability in pmtech to apply quad area lights with textures or animated shaders. Area lights are textured by using texture arrays which have mip maps that can be updated on the fly. This sample makes good use of render target mip map generation in d3d, opengl and via blit command encoder in metal and can be used as a unit test for that functionality.
-
 
