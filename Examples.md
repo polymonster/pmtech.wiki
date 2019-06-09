@@ -18,6 +18,14 @@ All render states and resources are created through create functions which retur
 
 Builds on top of the features introduced in the previous sample and introduces: texture loading, sampler states, texture binding, index buffer and draw indexed draw call.
 
+### Basic Compute
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/basic_compute/basic_compute.cpp)
+
+![Basic Compute](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/basic-compute.png)
+
+Set's up a basic compute pipeline which takes a read-write texture and converts the RGB input into a greyscale output. Currently compute is only supported on the Metal and D3D11 rendering path because of the lack of compute on OpenGL for MacOS.
+
 ### Render Target
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target/render_target.cpp)
@@ -60,17 +68,31 @@ Implementation of the legendary dear imgui. This sample also introduces blend st
 
 Provides a test bed for different blend modes. The application is configured using a pmfx config, which is used to supply different blend modes and render passes to render 2 images on top of each other. This test is useful to ensure all rendering backend blend modes are implemented correctly.
 
-### Texture Formats
+### Input
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/texture_formats/texture_formats.cpp)
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/input/input_example.cpp)
 
-![Texture Formats](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/texture-formats.png)
+![Input](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/input.gif)
 
-Provides a test bed for different texture format loading and rendering, it displays mip-maps to verify texture loading works correctly on all platforms and loads a number of different formats (if supported by the platform) such as uncompressed RGBA8 or compressed BC1-BC5.
+Demonstrates how to obtain data from input devices, it displays keyboard, mouse and raw gamepad input data as well as mapped gamepad data for known gamepad devices.
+
+### Rasterizer State
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/rasterizer_state/rasterizer_state.cpp)
+
+![Rasterizer State](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rasterizer-state.png)
+
+### Stencil Buffer
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_buffer/stencil_buffer.cpp)
+
+![Stencil Buffer](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/stencil-buffer.png)
 
 ### Play Sound
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/play_sound/play_sound.cpp)
+
+![Play Sound](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/play-sound.png)
 
 Demonstrates very basic sound playback using Fmod.
 
@@ -234,7 +256,6 @@ The entities demo demonstrates how the entity component system can handle large 
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/area-lights.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/area_lights/area_lights.cpp)
 
 This is an implementation of area lights with linearly transformed cosines. It adds the ability in pmtech to apply quad area lights with textures or animated shaders. Area lights are textured by using texture arrays which have mip maps that can be updated on the fly. This sample makes good use of render target mip map generation in d3d, opengl and via blit command encoder in metal and can be used as a unit test for that functionality.
-
 
 
 
