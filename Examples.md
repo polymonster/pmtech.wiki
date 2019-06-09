@@ -68,25 +68,21 @@ Implementation of the legendary dear imgui. This sample also introduces blend st
 
 Provides a test bed for different blend modes. The application is configured using a pmfx config, which is used to supply different blend modes and render passes to render 2 images on top of each other. This test is useful to ensure all rendering backend blend modes are implemented correctly.
 
-### Input
-
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/input/input_example.cpp)
-
-![Input](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/input.gif)
-
-Demonstrates how to obtain data from input devices, it displays keyboard, mouse and raw gamepad input data as well as mapped gamepad data for known gamepad devices.
-
 ### Rasterizer State
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/rasterizer_state/rasterizer_state.cpp)
 
 ![Rasterizer State](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rasterizer-state.png)
 
+Renders some cube meshes with different raster states: back-face, front-face and no-face culling plus wireframe fill mode to test rasteriser state across different platforms.
+
 ### Stencil Buffer
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_buffer/stencil_buffer.cpp)
 
 ![Stencil Buffer](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/stencil-buffer.png)
+
+Very basic sample to test stencil buffer, the back buffer stencil value is cleared to 0x22 and then a draw called is made using stencil test equal to ref 0x22. This will simply test the stencil buffer can be cleared and tested against.
 
 ### Play Sound
 
@@ -256,6 +252,5 @@ The entities demo demonstrates how the entity component system can handle large 
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/area-lights.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/area_lights/area_lights.cpp)
 
 This is an implementation of area lights with linearly transformed cosines. It adds the ability in pmtech to apply quad area lights with textures or animated shaders. Area lights are textured by using texture arrays which have mip maps that can be updated on the fly. This sample makes good use of render target mip map generation in d3d, opengl and via blit command encoder in metal and can be used as a unit test for that functionality.
-
 
 
