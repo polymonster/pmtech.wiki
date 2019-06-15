@@ -256,6 +256,8 @@ The entities demo demonstrates how the entity component system can handle large 
 
 #### Source
 - [area_lights.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/area_lights/area_lights.cpp)
+- [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
+- [area_lights.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/libs/area_lights.pmfx)
 
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/area-lights.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/area_lights/area_lights.cpp)
 
@@ -265,10 +267,14 @@ This is an implementation of area lights with linearly transformed cosines. It a
 
 #### Source
 - [stencil_shadows.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_shadows/stencil_shadows.cpp)
+- [stencil_shadows.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/stencil_shadows.jsn)
+- [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 
 [<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/stencil-shadows.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_shadows/stencil_shadows.cpp)
 
-This demo shows how pmfx can be used to configure complex rendering strategies by implementing stencil shadow volumes. The scene is rendered multiple times per light with a 2 sided stencil test to generate shadow volumes and additive blending to add lighting. Shadow extrusion is done in the vertex shader with a pre-computed edge mesh, where every edge from a polygon mesh has a degenerate quad which can be extruded in the light direction if it is on the silhouette of the mesh from the lights direction. 
+This demo shows how pmfx can be used to configure complex rendering strategies by implementing stencil shadow volumes. The scene is rendered multiple times per light with a 2 sided stencil test to generate shadow volumes and additive blending to add lighting. 
+
+Shadow volume extrusion is done in a vertex shader with a pre-computed edge mesh, where every edge from a polygon mesh has a degenerate quad which can be extruded in the light direction if it is on the silhouette of the mesh from the lights direction. 
 
 pmfx introduces "template" and "abstract" view types where the abstract view can be used to render template views multiple times.
 
