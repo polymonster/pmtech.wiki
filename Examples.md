@@ -261,3 +261,15 @@ The entities demo demonstrates how the entity component system can handle large 
 
 This is an implementation of area lights with linearly transformed cosines. It adds the ability in pmtech to apply quad area lights with textures or animated shaders. Area lights are textured by using texture arrays which have mip maps that can be updated on the fly. This sample makes good use of render target mip map generation in d3d, opengl and via blit command encoder in metal and can be used as a unit test for that functionality.
 
+### Stencil Shadow Volumes
+
+#### Source
+- [stencil_shadows.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_shadows/stencil_shadows.cpp)
+
+[<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/stencil-shadows.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_shadows/stencil_shadows.cpp)
+
+This demo shows how pmfx can be used to configure complex rendering strategies by implementing stencil shadow volumes. The scene is rendered multiple times per light with a 2 sided stencil test to generate shadow volumes and additive blending to add lighting. Shadow extrusion is done in the vertex shader with a pre-computed edge mesh, where every edge from a polygon mesh has a degenerate quad which can be extruded in the light direction if it is on the silhouette of the mesh from the lights direction. 
+
+pmfx introduces "template" and "abstract" view types where the abstract view can be used to render template views multiple times.
+
+This sample also acts a good unit test for the rendering backends and a workout for the stencil buffer which I often find to be an overlooked hardware feature these days.
