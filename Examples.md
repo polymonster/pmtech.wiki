@@ -84,13 +84,27 @@ Renders some cube meshes with different raster states: back-face, front-face and
 
 Very basic sample to test stencil buffer, the back buffer stencil value is cleared to 0x22 and then a draw called is made using stencil test equal to ref 0x22. This will simply test the stencil buffer can be cleared and tested against.
 
+### MSAA Resolve
+
+#### Source
+- [msaa_resolve.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/msaa_resolve/msaa_resolve.cpp)
+- [msaa_resolve.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/msaa_resolve.jsn)
+- [msaa_resolve.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/msaa_resolve.pmfx)
+
+[source code]
+
+![MSAA Resolve](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/msaa-resolve.png)
+
+Demonstrates how pmfx views can choose to resolve their render targets after rendering is complete. The sample shows that a colour target can be resolve with average, depth buffer with max and an additional render target with a custom shader technique that applies gradient and swaps colours. 
+
 ### Render Target Mip Maps
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
 
-![Stencil Buffer](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/render-target-mip-maps.png)
+![Render Target Mip Maps](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/render-target-mip-maps.png)
 
 Renders a simple scene into a render target and automatically generates mip maps for the render target. Uses glGenerateMipMap, mtlblitcommandencoder and GenerateMips (D3D11).
+
 
 ### Play Sound
 
