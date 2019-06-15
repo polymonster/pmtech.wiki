@@ -91,20 +91,19 @@ Very basic sample to test stencil buffer, the back buffer stencil value is clear
 - [msaa_resolve.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/msaa_resolve.jsn)
 - [msaa_resolve.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/msaa_resolve.pmfx)
 
-[source code]
-
 ![MSAA Resolve](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/msaa-resolve.png)
 
 Demonstrates how pmfx views can choose to resolve their render targets after rendering is complete. The sample shows that a colour target can be resolve with average, depth buffer with max and an additional render target with a custom shader technique that applies gradient and swaps colours. 
 
 ### Render Target Mip Maps
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
+#### Source
+- [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
+- [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
 
 ![Render Target Mip Maps](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/render-target-mip-maps.png)
 
 Renders a simple scene into a render target and automatically generates mip maps for the render target. Uses glGenerateMipMap, mtlblitcommandencoder and GenerateMips (D3D11).
-
 
 ### Play Sound
 
@@ -142,7 +141,7 @@ Shows how to create and add rigid body primitives through the pmtech entity comp
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/physics_constraints/physics_constraints.cpp)
 
-![Rigid Body Primitives](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/constraints.gif)
+![Physics Constraints](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/constraints.gif)
 
 Shows you how to attach point to point, hinge and 6 degrees of freedom constraints to rigid bodies. Press (T) or click the hand icon on the tool bar to enter physics picking mode, you can click to grab physics objects and move them.
 
@@ -159,6 +158,14 @@ This sample introduces more complex rigid bodies:
 - Compound rigid body - Dynamic concave shapes can be created from a collection of convex bodies.
 
 Press (T) or click the hand icon on the tool bar to enter physics picking mode, you can click to grab physics objects and move them.
+
+### Shadow Maps
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/shadow_maps/shadow_maps.cpp)
+
+![Shadow Maps](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/shadows.png)
+
+Simple scene with a single shadow map.
 
 ### Volume Texture
 
