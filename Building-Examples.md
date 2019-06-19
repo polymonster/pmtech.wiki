@@ -23,7 +23,7 @@ cd examples
 ../pmbuild -all -renderer metal
 ```
 
-### macOS / linux from the command line.
+### MacOS / Linux from the command line.
 ```shell
 cd examples
 ../pmbuild -all -ide gmake
@@ -31,7 +31,7 @@ cd build/osx
 make config=release
 ```
 
-### Windows from a MinGW, Cygwin terminal.
+### Windows from a MinGW or Cygwin terminal.
 ```shell
 cd examples
 ../pmbuild -all
@@ -52,6 +52,8 @@ cd examples
 ```
 
 You must have visual studio 2017 installed, and paste the directory containing the vcvarsall.exe into the command prompt, you only need to do this the first time you build.
+
+You will also be prompted to set windows SDK version on the first time you run.
 
 ### iOS on MacOS
 ```shell
