@@ -1,5 +1,7 @@
 The example projects slowly introduce engine features and also act as unit tests for specific functionality across all platforms.
 
+[Basic Triangle](https://github.com/polymonster/pmtech/wiki/Examples#basic-triangle)
+
 ### Basic Triangle
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/basic_triangle/basic_triangle.cpp)
