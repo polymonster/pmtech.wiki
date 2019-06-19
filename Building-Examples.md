@@ -9,12 +9,18 @@ cd pmtech
 
 ## Build the examples:
 
-### MacOS with Xcode.
+### MacOS with Xcode. (OpenGL)
 ```shell
 cd examples
 ../pmbuild -all
 cd build/osx
 open examples.xcworkspace
+```
+
+### MacOS with Metal
+```shell
+cd examples
+../pmbuild -all -renderer metal
 ```
 
 ### macOS / linux from the command line.
