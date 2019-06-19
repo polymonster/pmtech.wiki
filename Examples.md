@@ -1,10 +1,10 @@
 The example projects slowly introduce engine features and also act as unit tests for specific functionality across all platforms.
 
--[Basic Triangle](https://github.com/polymonster/pmtech/wiki/Examples#basic-triangle)
--[Basic Texture](https://github.com/polymonster/pmtech/wiki/Examples#basic-texture)
--[Basic Compute](https://github.com/polymonster/pmtech/wiki/Examples#basic-compute)
--[Render Target](https://github.com/polymonster/pmtech/wiki/Examples#render-target)
--[Debug Text](https://github.com/polymonster/pmtech/wiki/Examples#debug-text)
+- [Basic Triangle](https://github.com/polymonster/pmtech/wiki/Examples#basic-triangle)
+- [Basic Texture](https://github.com/polymonster/pmtech/wiki/Examples#basic-texture)
+- [Basic Compute](https://github.com/polymonster/pmtech/wiki/Examples#basic-compute)
+- [Render Target](https://github.com/polymonster/pmtech/wiki/Examples#render-target)
+- [Debug Text](https://github.com/polymonster/pmtech/wiki/Examples#debug-text)
 
 
 ### Basic Triangle
