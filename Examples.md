@@ -1,4 +1,4 @@
-The example projects slowly introduce engine features and also act as unit tests for specific functionality across all platforms.
+The example projects slowly introduce engine features and also act as unit tests for specific functionality across all platforms.  
 
 ### Contents
 
