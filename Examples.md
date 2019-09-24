@@ -64,7 +64,7 @@ Set's up a basic compute pipeline which takes a read-write texture and converts 
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target/render_target.cpp)
 
-![Render Target](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/render-target.png)
+![Render Target](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/render_target.png)
 
 Draws a triangle into a render target and then draws the render target into the backbuffer, introduces the new renderering features: render target creation and binding.
 
