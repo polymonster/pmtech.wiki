@@ -48,7 +48,7 @@ All render states and resources are created through create functions which retur
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/basic_texture/basic_texture.cpp)
 
-![Basic Texture](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/basic-texture.png)
+![Basic Texture](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/basic_texture.png)
 
 Builds on top of the features introduced in the previous sample and introduces: texture loading, sampler states, texture binding, index buffer and draw indexed draw call.
 
