@@ -38,7 +38,7 @@ open examples_osx.xcworkspace
 cd pmtech/examples
 pmbuild mac-gl -all 
 cd build/osx
-open examples_osx.xcworkspac
+open examples_osx.xcworkspace
 ```
 
 ### macOS from the command line. [![mac][2]][4]
