@@ -1,17 +1,3 @@
-[![linux][1]][4] Linux / GCC.    
-[![mac][2]][4]   macOS / Clang.  
-[![glsl][3]][4]  shaders / glsl.  
-[![win32][5]][7] Windows / vs2017.    
-[![hlsl][6]][7]  shaders / hlsl.  
-
-[1]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/1
-[2]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/2
-[3]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/3
-[4]: https://travis-ci.org/polymonster/pmtech
-[5]: https://ci.appveyor.com/api/projects/status/5n3aguiq1ppjrhws?svg=true 
-[6]: https://ci.appveyor.com/api/projects/status/9vecuh6cvoq1anuv?svg=true 
-[7]: https://ci.appveyor.com/project/polymonster/pmtech
-
 ## Clone:
 
 pmtech requires some submodules of my other repositories, so clone with sub modules and update submodules from time to time.
@@ -85,9 +71,9 @@ pmbuild win32-vulkan -all
 "Please enter the full path to the vc2017 installation directory containing vcvarsall.exe"
 ```
 
-You must have visual studio 2017 installed, and paste the directory containing the vcvarsall.exe into the command prompt, you only need to do this the first time you build.
+You must have Visual Studio 2017 or 2019 installed, and paste the directory containing the vcvarsall.bat into the command prompt, you only need to do this the first time you build.
 
-You will also be prompted to set windows SDK version on the first time you run.
+You will also be prompted to set Windows SDK version on the first time you run.
 
 ### iOS on macOS
 ```shell
