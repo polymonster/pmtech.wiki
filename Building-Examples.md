@@ -1,5 +1,7 @@
 ## Clone:
 
+pmtech requires some submodules of my other repositories, so clone with sub modules and update submodules from time to time.
+
 ```shell
 git clone https://github.com/polymonster/pmtech.git
 git submodule init
@@ -7,42 +9,50 @@ git submodule update
 cd pmtech
 ```
 
+## Add pmtech to your path:
+
+For maximum convenience add pmtech to your path, to build we will use "pmbuild".
+
 ## Build the examples:
 
-### MacOS with Xcode. (OpenGL)
-```shell
-cd examples
-../pmbuild -all
+### macOS for Xcode with Metal
+
+```
+cd pmtech/examples
+pmbuild mac -all 
 cd build/osx
-open examples.xcworkspace
+open examples_osx.xcworkspace
 ```
 
-### MacOS with Metal
-```shell
-cd examples
-../pmbuild -all -renderer metal
+### macOS for Xcode with OpenGL
+
+```
+cd pmtech/examples
+pmbuild mac-gl -all 
+cd build/osx
+open examples_osx.xcworkspac
 ```
 
-### MacOS / Linux from the command line.
+### macOS from the command line.
+
 ```shell
 cd examples
-../pmbuild -all -ide gmake
+pmbuild mac-gl-ci -all
 cd build/osx
 make config=release
-```
 
-### Windows from a MinGW or Cygwin terminal.
+### Windows for vs2017 with Direct3D11.
+
 ```shell
 cd examples
-../pmbuild -all
-cd build/win32
-open examples.sln
+pmbuild win32 -all
 ```
 
-### Windows from cmd prompt.
+### Windows for vs2017 with Vulkan.
+
 ```shell
 cd examples
-../build.bat
+pmbuild win32-vulkan -all
 ```
 
 **Note for windows users, if you see this message during the build:**
@@ -55,7 +65,7 @@ You must have visual studio 2017 installed, and paste the directory containing t
 
 You will also be prompted to set windows SDK version on the first time you run.
 
-### iOS on MacOS
+### iOS on macOS
 ```shell
 cd examples
 ../pmbuild -all -platform iOS
