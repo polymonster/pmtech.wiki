@@ -50,7 +50,7 @@ cd build/osx
 make config=release
 ```
 
-### Linux with makefiles for OpenGL [![linux][1]][4]
+### Linux with makefiles with OpenGL [![linux][1]][4]
 
 ```
 cd examples
