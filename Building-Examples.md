@@ -19,7 +19,7 @@ cd pmtech
 
 ## Add pmtech to your path:
 
-For maximum convenience add pmtech to your path, to build we will use "pmbuild".
+For maximum convenience add pmtech to your path, to build we will use "pmbuild". You can use "../pmbuild" if you do not add pmtech to your path.
 
 ## Build the examples:
 
