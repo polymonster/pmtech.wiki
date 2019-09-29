@@ -25,7 +25,7 @@ For maximum convenience add pmtech to your path, to build we will use "pmbuild".
 
 ## Build the examples:
 
-### macOS for Xcode with Metal
+### macOS for Xcode with Metal [![mac][3]][4]
 
 ```
 cd pmtech/examples
