@@ -5,6 +5,8 @@
 [5]: https://ci.appveyor.com/api/projects/status/5n3aguiq1ppjrhws?svg=true 
 [6]: https://ci.appveyor.com/api/projects/status/9vecuh6cvoq1anuv?svg=true 
 [7]: https://ci.appveyor.com/project/polymonster/pmtech
+[8]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
+[9]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/5
 
 ## Clone:
 
