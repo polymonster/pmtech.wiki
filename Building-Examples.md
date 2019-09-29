@@ -7,6 +7,7 @@
 [7]: https://ci.appveyor.com/project/polymonster/pmtech
 [8]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
 [9]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/5
+[10]: https://ci.appveyor.com/api/projects/status/x2k1auhbqivo7ugk?svg=true
 
 ## Clone:
 
@@ -68,7 +69,7 @@ cd examples
 pmbuild win32 -all
 ```
 
-### Windows for vs2017 with Vulkan.
+### Windows for vs2017 with Vulkan. [![win32][10]][7]
 
 ```shell
 cd examples
