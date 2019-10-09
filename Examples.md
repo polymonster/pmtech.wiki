@@ -34,6 +34,7 @@ The example projects slowly introduce engine features and also act as unit tests
 30. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
 31. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
 32. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
+33. Compute Demo (work in progress)..
 
 ### Basic Triangle
 
