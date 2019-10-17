@@ -1,8 +1,8 @@
-pmtech has a build pipeline called pmbuild, it is used to generate projects and makefiles to build code and to build and optimise data ready for platform specific use. It uses python as the basis of the build pipeline which in turn brings together a selection of other scripts, tools and binaries for individual tasks.
+pmtech has a build pipeline called pmbuild, it is used to generate projects and makefiles to build code and to build and optimise data ready for platform specific use. It uses python as a base which brings together a selection of other scripts, tools and binaries for executing individual tasks.
 
-Config files are used to configure build profiles and tasks, the config files are written in [jsn](https://github.com/polymonster/jsn) a syntax similar to json which is more lenient and user friendly. 
+Config files are used to configure build profiles and tasks, the config files are written in [jsn](https://github.com/polymonster/jsn) a syntax similar to json which is more lenient and user friendly.
 
-For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured. 
+For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured, due to the complexity of support many platforms and rendering backends, the number of profiles explodes but jsn allows inheritance to minimise redundant configuration.
 
 When invoking pmbuild, a file named "config.jsn" is required in the current working directory. A file named "config.user.jsn" can be supplied which is ignored by git, so here you can add user specific settings such as directory paths or credentials.
 
@@ -53,6 +53,8 @@ tasks (in order of execution):
 ```
 
 ## Example config.jsn
+
+The config.jsn is where you can configure individual tasks, you can run indivdual help on ech task through pmbuild to check the syntax and format of the config code, pmtech/examples has many profiles to use as a starting point and it should hopefully be quite clear of how to configure new profiles.
 
 ```
 mac: {
