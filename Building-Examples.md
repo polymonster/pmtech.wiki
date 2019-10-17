@@ -27,7 +27,8 @@ For maximum convenience add pmtech to your path, to build we will use "pmbuild".
 
 ## Build the examples:
 
-### macOS for Xcode with Metal [![mac][3]][4]
+### macOS for Xcode with Metal  
+[![mac][3]][4]
 
 ```
 cd pmtech/examples
@@ -36,7 +37,8 @@ cd build/osx
 open examples_osx.xcworkspace
 ```
 
-### macOS for Xcode with OpenGL [![mac][2]][4]
+### macOS for Xcode with OpenGL  
+[![mac][2]][4]
 
 ```
 cd pmtech/examples
@@ -45,7 +47,8 @@ cd build/osx
 open examples_osx.xcworkspace
 ```
 
-### macOS from the command line. [![mac][2]][4]
+### macOS from the command line.  
+[![mac][2]][4]
 
 ```shell
 cd examples
@@ -54,7 +57,8 @@ cd build/osx
 make config=release
 ```
 
-### Linux with makefiles with OpenGL [![linux][1]][4]
+### Linux with makefiles with OpenGL  
+[![linux][1]][4]
 
 ```
 cd examples
@@ -63,21 +67,24 @@ cd build/linux
 make config=release
 ```
 
-### Windows for vs2017 with Direct3D11. [![win32][5]][7]
+### Windows for vs2017 with Direct3D11.  
+[![win32][5]][7]
 
 ```shell
 cd examples
 pmbuild win32 -all
 ```
 
-### Windows for vs2017 with Vulkan. [![win32][10]][7]
+### Windows for vs2017 with Vulkan.  
+[![win32][10]][7]
 
 ```shell
 cd examples
 pmbuild win32-vulkan -all
 ```
 
-### Windows for vs2017 with OpenGL. [![win32][11]][7]
+### Windows for vs2017 with OpenGL.  
+[![win32][11]][7]
 
 ```shell
 cd examples
