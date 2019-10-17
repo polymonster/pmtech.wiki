@@ -36,6 +36,7 @@ pmbuild mac -all
 cd build/osx
 open examples_osx.xcworkspace
 ```
+___
 
 ### macOS for Xcode with OpenGL  
 [![mac][2]][4]
@@ -46,6 +47,7 @@ pmbuild mac-gl -all
 cd build/osx
 open examples_osx.xcworkspace
 ```
+___
 
 ### macOS from the command line.  
 [![mac][2]][4]
@@ -56,6 +58,7 @@ pmbuild mac-gl-ci -all
 cd build/osx
 make config=release
 ```
+___
 
 ### Linux with makefiles with OpenGL  
 [![linux][1]][4]
@@ -66,6 +69,7 @@ pmbuild linux -all
 cd build/linux
 make config=release
 ```
+___
 
 ### Windows for vs2017 with Direct3D11.  
 [![win32][5]][7]
@@ -74,6 +78,7 @@ make config=release
 cd examples
 pmbuild win32 -all
 ```
+___
 
 ### Windows for vs2017 with Vulkan.  
 [![win32][10]][7]
@@ -82,6 +87,7 @@ pmbuild win32 -all
 cd examples
 pmbuild win32-vulkan -all
 ```
+___
 
 ### Windows for vs2017 with OpenGL.  
 [![win32][11]][7]
@@ -90,6 +96,7 @@ pmbuild win32-vulkan -all
 cd examples
 pmbuild win32-gl -all
 ```
+___
 
 **Note for windows users, if you see this message during the build:**
 ```shell
