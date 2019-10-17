@@ -76,6 +76,13 @@ cd examples
 pmbuild win32-vulkan -all
 ```
 
+### Windows for vs2017 with OpenGL. [![win32][11]][7]
+
+```shell
+cd examples
+pmbuild win32-gl -all
+```
+
 **Note for windows users, if you see this message during the build:**
 ```shell
 "Cannot find 'vcvarsall.exe'"
