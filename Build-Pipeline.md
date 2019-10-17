@@ -1,10 +1,10 @@
 pmtech has a build pipeline called pmbuild, it is used to generate projects and makefiles to build code and to build and optimise data ready for platform specific use. It uses python as a base which brings together a selection of other scripts, tools and binaries for executing individual tasks.
 
-Config files are used to configure build profiles and tasks, the config files are written in [jsn](https://github.com/polymonster/jsn) a syntax similar to json which is more lenient and user friendly.
+Config files are used to configure build profiles and tasks, the config files are written in [jsn](https://github.com/polymonster/jsn), a syntax similar to json which is more lenient and user friendly.
 
-For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured, due to the complexity of support many platforms and rendering backends, the number of profiles explodes but jsn allows inheritance to minimise redundant configuration.
+For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured. Due to the complexity of supporting many platforms and rendering backends, the number of profiles explodes but jsn allows inheritance to minimise redundant configuration.
 
-When invoking pmbuild, a file named "config.jsn" is required in the current working directory. A file named "config.user.jsn" can be supplied which is ignored by git, so here you can add user specific settings such as directory paths or credentials.
+When invoking pmbuild, a file named "config.jsn" is required in the current working directory. A file named "config.user.jsn" can be supplied which is ignored by git, so here you can add user specific settings such as directory paths or credentials. The user config and base config are merged together to form one config used at build time. 
 
 ## Invoking pmbuild
 
