@@ -1,12 +1,18 @@
 pmtech has a build pipeline called pmbuild, it is used to generate projects and makefiles to build code and to build and optimise data ready for platform specific use. It uses python as the basis of the build pipeline which in turn brings together a selection of other scripts, tools and binaries for individual tasks.
 
-Config files are used to configure build profiles and tasks, the config files are written in .jsn a syntax similar to json which is more lenient and user friendly. For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured. 
+Config files are used to configure build profiles and tasks, the config files are written in [jsn](https://github.com/polymonster/jsn) a syntax similar to json which is more lenient and user friendly. 
 
-When invoking pmbuild, a file named "config.jsn" is required.
+For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured. 
+
+When invoking pmbuild, a file named "config.jsn" is required in the current working directory. A file named "config.user.jsn" can be supplied which is ignored by git, so here you can add user specific settings such as directory paths or credentials.
+
+## Invoking pmbuild
 
 ```
 pmbuild mac -all
 ```
+
+## Help
 
 ```
 pmbuild -help ------------------------------------------------------------------
