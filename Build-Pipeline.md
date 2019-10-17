@@ -9,12 +9,14 @@ When invoking pmbuild, a file named "config.jsn" is required in the current work
 ## Invoking pmbuild
 
 ```
-pmbuild mac -all
+pmbuild <profile> <tasks...>
 ```
 
 ## Help
 
 ```
+pmbuild -help
+
 pmbuild -help ------------------------------------------------------------------
 --------------------------------------------------------------------------------
 
