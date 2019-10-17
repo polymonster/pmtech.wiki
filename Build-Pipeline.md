@@ -1,54 +1,98 @@
-pmtech has a build pipeline to build assets and configure projects. It uses NVTT to build textures and premake5 to generate projects, the rest of the pipeline is written in python which also brings all of the build jobs together in a nice cross platform way.
+pmtech has a build pipeline called pmbuild, it is used to generate projects and makefiles to build code and to build and optimise data ready for platform specific use. It uses python as the basis of the build pipeline which in turn brings together a selection of other scripts, tools and binaries for individual tasks.
 
-It can be invoked as follows:
+Config files are used to configure build profiles and tasks, the config files are written in .jsn a syntax similar to json which is more lenient and user friendly. For reference take a look at [config.jsn](https://github.com/polymonster/pmtech/blob/master/examples/config.jsn) in the pmtech examples for an in depth look at how builds are configured. 
+
+When invoking pmbuild, a file named "config.jsn" is required.
 
 ```
-pmtech/pmbuild -help
---------------------------------------------------------------------------------
-pmtech build -------------------------------------------------------------------
---------------------------------------------------------------------------------
-run with no arguments for prompted input
-commandline arguments:
-    -all <build all>
-    -premake - <generate projects and workspaces>
-    -shaders - <generate shaders and compile binaries>
-    -models - <make binary mesh and animation files>
-    -textures - <compress textures and generate mips>
-    -audio - <compress and convert audio to platorm format>
-    -fonts - <copy fonts to data directory>
-    -configs - <copy json configs to data directory>
-    -scenes - <copy scene files to data directory>
-    -platform <osx, win32, ios, linux, android>
-    -ide <xcode4, vs2015, v2017, gmake, android-studio>
-    -clean <clean build, bin and temp dirs>
-    -renderer <dx11, opengl, metal>
-    -toolset <gcc, clang, msc>
---------------------------------------------------------------------------------
-```
-For best results add the pmtech root directory to your path so you can call pmbuild from anywhere.
-
-```shell
-pmbuild -all -platform ios
+pmbuild mac -all
 ```
 
-## Build Config
-Projects can be configured through a json config file to locate assets and directories, just place a file named build_config.json into a directory and setup the following values:
+```
+pmbuild -help ------------------------------------------------------------------
+--------------------------------------------------------------------------------
 
-```json
-{
-    "pmtech_dir": "..",
-    "textures_dir": "assets/textures",
-    "models_dir": "assets/mesh",
-    "shaders_dir" "assets/shaders"
-}
-```  
+usage: pmbuild <profile> <tasks...>
 
-## User Build Config
-For any user specific settings you can add user_build_config.json (this file will not be version controlled), this is useful for windows users where you may need to set the windows sdk version or vcvarsall.bat location:
+options:
+    -help (display this dialog).
+    -<task> -help (display task help).
+    -cfg (print jsn config for current profile).
+    -msbuild (indicates msbuild prompt and no need to call vcvarsall.bat
 
-```json
-{
-    "vcvarsall_dir": "C:\\Program Files (x86)\\Microsoft Visual Studio\\2017\\Community\\VC\\Auxiliary\\Build",
-    "sdk_version" "10.7100.0"
-}
-``` 
+profiles:
+    config.jsn (edit task settings in here)
+        base
+        mac
+        mac-gl
+        mac-gl-ci
+        mac-metal-ci
+        win32
+        win32-vulkan
+        win32-gl
+        linux
+        linux-vulkan
+
+tasks (in order of execution):
+    -all (builds all tasks).
+    -n<task name> (excludes task).
+    -clean (delete specified directories).
+    -libs (build thirdparty libs).
+    -premake (run premake, generate ide projects).
+    -models (convert to binary model, skeleton and material format).
+    -pmfx (shader compilation, code-gen, meta-data gen).
+    -textures (convert, compress, generate mip-maps, arrays, cubemaps).
+    -copy (copy files, folders or wildcards) [src, dst].
+
+```
+
+## Example config.jsn
+
+```
+mac: {
+        jsn_inherit: ["base"],
+        
+        clean: [
+            "build/osx",
+            "bin/osx",
+            "temp"
+        ],
+        
+        libs: [
+            "cd ../third_party && ./build_libs.sh osx",
+        ],
+        
+        premake: [
+            "xcode4",
+            "--renderer=metal", 
+            "--platform_dir=osx"
+        ],
+        
+        pmfx: [
+            "-shader_platform metal",
+            "-shader_version macosx",
+            "-i assets/shaders ../assets/shaders",
+            "-o bin/osx/data/pmfx/metal",
+            "-h shader_structs",
+            "-t temp/shaders",
+            "-source"
+        ],
+        
+        models: [
+            ["assets/mesh", "bin/osx/data/models"]
+        ],
+        
+        textures: [
+            ["assets/textures", "bin/osx/data/textures"],
+            ["../assets/textures", "bin/osx/data/textures"]
+        ],
+        
+        copy: [
+            ["assets/audio", "bin/osx/data/audio"],
+            ["../assets/audio", "bin/osx/data/audio"],
+            ["assets/configs", "bin/osx/data/configs"],
+            ["../assets/configs", "bin/osx/data/configs"],
+            ["../assets/fonts", "bin/osx/data/fonts"]
+        ]
+    },
+```
