@@ -2,39 +2,56 @@ The example projects slowly introduce engine features and also act as unit tests
 
 ### Contents
 
-1. [Basic Triangle](https://github.com/polymonster/pmtech/wiki/Examples#basic-triangle)
-2. [Basic Texture](https://github.com/polymonster/pmtech/wiki/Examples#basic-texture)
-3. [Basic Compute](https://github.com/polymonster/pmtech/wiki/Examples#basic-compute)
-4. [Render Target](https://github.com/polymonster/pmtech/wiki/Examples#render-target)
-5. [Debug Text](https://github.com/polymonster/pmtech/wiki/Examples#debug-text)
-6. [Input](https://github.com/polymonster/pmtech/wiki/Examples#input)
-7. [ImGui](https://github.com/polymonster/pmtech/wiki/Examples#imgui)
-8. [Blend Modes](https://github.com/polymonster/pmtech/wiki/Examples#blend-modes)
-9. [Texture Formats](https://github.com/polymonster/pmtech/wiki/Examples#texture-formats)
-10. [Rasterizer State](https://github.com/polymonster/pmtech/wiki/Examples#rasterizer-state)
-11. [Stencil Buffer](https://github.com/polymonster/pmtech/wiki/Examples#stencil-buffer)
-12. [MSAA Resolve](https://github.com/polymonster/pmtech/wiki/Examples#msaa-resolve)
-13. [Render Target Mip Maps](https://github.com/polymonster/pmtech/wiki/Examples#render-target-mip-maps)
-14. [Play Sound](https://github.com/polymonster/pmtech/wiki/Examples#play-sound)
-15. [Audio Player](https://github.com/polymonster/pmtech/wiki/Examples#audio-player)
-16. [Shader Toy](https://github.com/polymonster/pmtech/wiki/Examples#shader-toy)
-17. [Rigid Body Primitives](https://github.com/polymonster/pmtech/wiki/Examples#rigid-body-primitives)
-18. [Physics Constraints](https://github.com/polymonster/pmtech/wiki/Examples#physics-constraints)
-19. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
-20. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
-21. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
-22. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
-23. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
-24. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
-25. [Data Driven Renderer](https://github.com/polymonster/pmtech/wiki/Examples#data-driven-renderer)
-26. [Data Driven Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#data-driven-post-processing)
-27. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
-28. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
-29. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
-30. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
-31. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
-32. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
-33. Compute Demo (work in progress)..
+1. [Empty Project](https://github.com/polymonster/pmtech/wiki/Examples#empty-project)
+2. [Clear](https://github.com/polymonster/pmtech/wiki/Examples#clear)
+3. [Basic Triangle](https://github.com/polymonster/pmtech/wiki/Examples#basic-triangle)
+4. [Basic Texture](https://github.com/polymonster/pmtech/wiki/Examples#basic-texture)
+5. [Basic Compute](https://github.com/polymonster/pmtech/wiki/Examples#basic-compute)
+6. [Render Target](https://github.com/polymonster/pmtech/wiki/Examples#render-target)
+7. [Depth Test](https://github.com/polymonster/pmtech/wiki/Examples#depth-test)
+8. [Debug Text](https://github.com/polymonster/pmtech/wiki/Examples#debug-text)
+9. [Input](https://github.com/polymonster/pmtech/wiki/Examples#input)
+10. [ImGui](https://github.com/polymonster/pmtech/wiki/Examples#imgui)
+11. [Blend Modes](https://github.com/polymonster/pmtech/wiki/Examples#blend-modes)
+12. [Texture Formats](https://github.com/polymonster/pmtech/wiki/Examples#texture-formats)
+13. [Rasterizer State](https://github.com/polymonster/pmtech/wiki/Examples#rasterizer-state)
+14. [Stencil Buffer](https://github.com/polymonster/pmtech/wiki/Examples#stencil-buffer)
+15. [MSAA Resolve](https://github.com/polymonster/pmtech/wiki/Examples#msaa-resolve)
+16. [Render Target Mip Maps](https://github.com/polymonster/pmtech/wiki/Examples#render-target-mip-maps)
+17. [Play Sound](https://github.com/polymonster/pmtech/wiki/Examples#play-sound)
+18. [Audio Player](https://github.com/polymonster/pmtech/wiki/Examples#audio-player)
+19. [Shader Toy](https://github.com/polymonster/pmtech/wiki/Examples#shader-toy)
+20. [Rigid Body Primitives](https://github.com/polymonster/pmtech/wiki/Examples#rigid-body-primitives)
+21. [Physics Constraints](https://github.com/polymonster/pmtech/wiki/Examples#physics-constraints)
+22. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
+23. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
+24. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
+25. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
+26. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
+27. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
+28. [Data Driven Renderer](https://github.com/polymonster/pmtech/wiki/Examples#data-driven-renderer)
+29. [Data Driven Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#data-driven-post-processing)
+30. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
+31. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
+32. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
+33. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
+34. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
+35. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
+36. Compute Demo (work in progress)..
+
+### Empty Project
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/empty_project/empty_project.cpp)
+
+The first sample shows how to hook yourself into the pmtech entry point and create an empty window.
+
+### Clear
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/clear/clear.cpp)
+
+![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/clear.png)
+
+Very basic sample just shows the bare minimum rendering code required to bind the back buffer and clear it.
 
 ### Basic Triangle
 
@@ -69,6 +86,14 @@ Set's up a basic compute pipeline which takes a read-write texture and converts 
 ![Render Target](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/render_target.png)
 
 Draws a triangle into a render target and then draws the render target into the backbuffer, introduces the new renderering features: render target creation and binding.
+
+### Depth Test
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/depth_test/depth_test.cpp)
+
+![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/depth_test.png)
+
+Draws 2 triangles in front to back order and uses the depth test to correctly draw the teal triangle behind the gold one, without a working depth test the gold triangle would not be seen, this sample uses the back buffers depth buffer which is part of the swap chain.
 
 ### Debug Text
 
