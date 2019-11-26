@@ -9,8 +9,8 @@ Other key points to coding style:
 - Minimalistic.
 - Data oriented.
 - Shallow call stacks.
-- Minimise dependencies in headers with forward declarations.
-- Hide implementation in cpp files, move as much as possible inside single compilation unit.
+- Minimise dependencies in headers.
+- Hide implementation in cpp files.
 - Prefer pure functions.
 - Limited use of dynamic polymorphism.
 - Multithreaded systems using command buffers to communicate.
