@@ -129,7 +129,7 @@ Draws debug text to the screen, introduces new rendering functionality of gpu bu
 
 ![Buffer multi update](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/buffer_multi_update.png)
 
-This example is to test graphics API backend conformance. 
+This example is to test graphics API backend conformance. If the test passes you will see 4 different coloured quads, if the test fails you will only be able to see 1 quad.
 
 OpenGL and Direct3D11 allow buffers to be updated multiple times per frame, the contents of a buffer when used in a draw call will be the same when the GPU consumes command buffer as it was on the CPU when the draw call was issued. 
 
