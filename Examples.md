@@ -104,6 +104,15 @@ Draws 2 triangles in front to back order and uses the depth test to correctly dr
 
 Using similar code to the render target sample, this sample instead renders the triangle into a depth stencil target which is then rendered to the screen as a texture. This ensures that all rendering back-ends can create depth stencil targets and the perform the associated steps to setup resource views or image views so the depth values can be read in a shader.
 
+### Texture Array
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/texture_array/texture_array.cpp)
+[texture export](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/zombie.cont/export.jsn)
+
+![Texture Array](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/texture-array.gif)
+
+Simple demonstration / test of a texture array, the array texture is generated in the pmbuild pipeline from a container folder (zombie.cont) with individual images. The images in the folder are sorted by name and packed into a texture array.
+
 ### Debug Text
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/debug_text/debug_text.cpp)
@@ -241,9 +250,9 @@ Press (T) or click the hand icon on the tool bar to enter physics picking mode, 
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/shadow_maps/shadow_maps.cpp)
 
-![Shadow Maps](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/shadows.png)
+![Shadow Maps](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/shadow-maps.gif)
 
-Simple scene with a single shadow map.
+Demonstrates variable number of shadow maps via texture arrays. Orthogonal directional (texture 2d array), perspective spot lights (texture 2d array) and omni directional point lights (texture cube array)
 
 ### Volume Texture
 
