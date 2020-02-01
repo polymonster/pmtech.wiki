@@ -41,6 +41,7 @@ The example projects slowly introduce engine features and also act as unit tests
 37. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
 38. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
 39. Compute Demo (work in progress)..
+40. IK (work in progress)..
 
 ### Empty Project
 
