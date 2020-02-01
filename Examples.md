@@ -106,10 +106,10 @@ Using similar code to the render target sample, this sample instead renders the 
 
 ### Texture Array
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/texture_array/texture_array.cpp)
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/texture_array/texture_array.cpp)  
 [texture export](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/zombie.cont/export.jsn)
 
-![Texture Array](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/texture-array.gif)
+![Texture Array](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/texture-array.gif)
 
 Simple demonstration / test of a texture array, the array texture is generated in the pmbuild pipeline from a container folder (zombie.cont) with individual images. The images in the folder are sorted by name and packed into a texture array.
 
@@ -120,6 +120,20 @@ Simple demonstration / test of a texture array, the array texture is generated i
 ![Debug Text](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/debug-text.png)
 
 Draws debug text to the screen, introduces new rendering functionality of gpu buffer update, constant buffers and constant buffer binding.
+
+### Buffer multi update
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/buffer_multi_update/buffer_multi_update.cpp)
+
+![Buffer multi update](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/buffer_multi_update.png)
+
+This example is to test graphics API backend conformance. 
+
+OpenGL and Direct3D11 allow buffers to be updated multiple times per frame, the contents of a buffer when used in a draw call will the same when the GPU consumes command buffer as it was on the CPU when the raw call is made. 
+
+Metal, Vulkan and other game console platforms do not support this behaviour natively, the contents of a buffer during a draw call when the GPU consumes the command buffer will be that of the last time the buffer had been updated.
+
+To support this behaviour on platforms which do not natively support it a ring buffer can be used to push dynamic draw data and preserve a buffers contents at the time the CPU made the draw call, this behaviour is typically implemented by older graphics API drivers (Direct3D11- and OpenGL3- etc).
 
 ### Input
 
