@@ -129,9 +129,9 @@ Draws debug text to the screen, introduces new rendering functionality of gpu bu
 
 This example is to test graphics API backend conformance. 
 
-OpenGL and Direct3D11 allow buffers to be updated multiple times per frame, the contents of a buffer when used in a draw call will the same when the GPU consumes command buffer as it was on the CPU when the raw call is made. 
+OpenGL and Direct3D11 allow buffers to be updated multiple times per frame, the contents of a buffer when used in a draw call will be the same when the GPU consumes command buffer as it was on the CPU when the draw call was issued. 
 
-Metal, Vulkan and other game console platforms do not support this behaviour natively, the contents of a buffer during a draw call when the GPU consumes the command buffer will be that of the last time the buffer had been updated.
+Metal, Vulkan and other game console graphics API's typically do not support this behaviour, the contents of a buffer during a draw call when the GPU consumes the command buffer will be that of the last buffer update.
 
 To support this behaviour on platforms which do not natively support it a ring buffer can be used to push dynamic draw data and preserve a buffers contents at the time the CPU made the draw call, this behaviour is typically implemented by older graphics API drivers (Direct3D11- and OpenGL3- etc).
 
