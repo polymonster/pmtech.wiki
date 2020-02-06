@@ -30,14 +30,19 @@ pmtech has a number of platforms and rendering backends, for best results:
 **Recommendations**
 
 **Mac**
--- Metal API (Macbook Pro 2015 onwards should support all features)
+-- Metal 2.0 is recommended for all features.
 **iOS**
--- Metal API is the only supported platform.
+-- Metal API is now the only supported platform.  
 **Windows**
--- D3D11 with Shader Model 5.0 hardware is preferred, although shader model 3/4 and OpenGL also work.
+-- D3D11 with Shader Model 5.0 hardware is preferred, although shader model 3/4 and OpenGL also work.  
 **Linux**
--- OpenGL Recommended.
+-- OpenGL is currently the only supported platform, Vulkan is on it's way.  
 
+**Vulkan**
+PC platform is working with majority of samples but it has some missing features.
+
+**OpenGL**
+Compute and Texture Cube Arrays are missing features.
 
 
 ## Build the examples:
