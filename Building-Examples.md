@@ -25,9 +25,20 @@ cd pmtech
 
 For maximum convenience add pmtech to your path, to build we will use "pmbuild". You can use "../pmbuild" if you do not add pmtech to your path.
 
-** For rendering backend it is recommended to use Metal on Mac, D3D11 on Windows because these are the most stable and compliant platforms **
-** Shader Model 5.0 compatible hardware is also recommended for D3D11 for all features, although sm 3/4 should work with some missing features **
-** OpenGL is feature complete, but not as often tested, Vulkan is work in progress **
+pmtech has a number of platforms and rendering backends, for best results:
+
+**Recommendations**
+
+**Mac**
+-- Metal API (Macbook Pro 2015 onwards should support all features)
+**iOS**
+-- Metal API is the only supported platform.
+**Windows**
+-- D3D11 with Shader Model 5.0 hardware is preferred, although shader model 3/4 and OpenGL also work.
+**Linux**
+-- OpenGL Recommended.
+
+
 
 ## Build the examples:
 
