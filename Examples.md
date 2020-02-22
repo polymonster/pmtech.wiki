@@ -32,8 +32,8 @@ The example projects slowly introduce engine features and also act as unit tests
 28. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
 29. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
 30. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
-21. [Data Driven Renderer](https://github.com/polymonster/pmtech/wiki/Examples#data-driven-renderer)
-32. [Data Driven Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#data-driven-post-processing)
+21. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
+32. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
 33. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
 34. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
 35. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
@@ -309,7 +309,7 @@ Loads a skinned mesh and applies an animation, to show how to use animation cont
 
 Uses vertex stream out (d3d) or transform feedback (opengl) to demonstrate how to skin a model once, and render it many times via instancing. This strategy could be used to skin a model once and then render multiple times into shadow maps or other buffers without having to pay the overhead of skinning during each pass.
 
-### Data Driven Renderer
+### Scriptable Renderer
 
 #### Source
 - [pmfx_renderer_demo.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/pmfx_renderer/pmfx_renderer_demo.cpp)
@@ -325,7 +325,7 @@ Uses vertex stream out (d3d) or transform feedback (opengl) to demonstrate how t
 
 The sample can render entities in the component entity system with 100 lights in forward, deferred or z-prepass render mode (I plan to add fwd+, clustered and other methods here too). The entity component scene is rendered via a scene view renderer and all render state is defined in config files, configs can include one another and views can be inherited making the system very powerful to create different rendering strategies with minimal amounts of code duplication. 
 
-### Data Driven Post Processing
+### Scriptable Post Processing
 
 #### Source
 - [post_process.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
