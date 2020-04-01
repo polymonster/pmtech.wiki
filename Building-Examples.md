@@ -5,10 +5,11 @@
 [5]: https://ci.appveyor.com/api/projects/status/5n3aguiq1ppjrhws?svg=true 
 [6]: https://ci.appveyor.com/api/projects/status/9vecuh6cvoq1anuv?svg=true 
 [7]: https://ci.appveyor.com/project/polymonster/pmtech
-[8]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
-[9]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/5
+[8]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/5
+[9]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/6
 [10]: https://ci.appveyor.com/api/projects/status/x2k1auhbqivo7ugk?svg=true
 [11]: https://ci.appveyor.com/api/projects/status/gff2joyg6h6jj72p?svg=true
+[12]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
 
 ## Clone:
 
@@ -119,10 +120,10 @@ You must have Visual Studio 2017 or 2019 installed, and paste the directory cont
 
 You will also be prompted to set Windows SDK version on the first time you run.
 
-### iOS on macOS
+### iOS with Metal on macOS
 ```shell
 cd examples
-../pmbuild -all -platform iOS
+../pmbuild ios
 cd build/ios
 open examples.xcworkspace
 ```
@@ -130,7 +131,7 @@ open examples.xcworkspace
 ### Android on MacOS or win32 from a MinGW terminal
 ```shell
 cd examples
-../pmbuild -all -ide android-studio
+../pmbuild android
 cd build/android
 open in android studio
 ```
