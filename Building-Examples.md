@@ -121,6 +121,8 @@ You must have Visual Studio 2017 or 2019 installed, and paste the directory cont
 You will also be prompted to set Windows SDK version on the first time you run.
 
 ### iOS with Metal on macOS
+[![mac][12]][4]
+
 ```shell
 cd examples
 ../pmbuild ios
