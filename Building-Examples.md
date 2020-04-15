@@ -22,6 +22,12 @@ git submodule update
 cd pmtech
 ```
 
+## Dependencies
+
+Windows users need [vcredist 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=40784) for the glsl/spirv validator.
+
+please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
+
 ## Add pmtech to your path:
 
 For maximum convenience add pmtech to your path, to build we will use "pmbuild". You can use "../pmbuild" if you do not add pmtech to your path.
