@@ -26,7 +26,9 @@ cd pmtech
 
 Windows users need [vcredist 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=40784) for the glsl/spirv validator.
 
-please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
+I you want to target Vulkan please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
+
+If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org/docs/getting_started/index.html).
 
 ## Add pmtech to your path:
 
@@ -142,4 +144,15 @@ cd examples
 ../pmbuild android
 cd build/android
 open in android studio
+```
+
+### Web Assembly via Emscripten
+
+Make sure yo setup you emsdk_env first.
+
+```shell
+cd examples
+../pmbuild web
+cd build/web
+emmake make 
 ```
