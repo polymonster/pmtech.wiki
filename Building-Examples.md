@@ -156,3 +156,12 @@ cd examples
 cd build/web
 emmake make 
 ```
+
+Then locate the built file and serve them using python simple http server, or similar:
+
+```
+cd ../../bin/web
+python -m SimpleHTTPServer 8000
+```
+
+Open localhost:8000 in a browser.
