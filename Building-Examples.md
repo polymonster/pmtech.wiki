@@ -148,7 +148,7 @@ open in android studio
 
 ### Web Assembly via Emscripten
 
-Make sure yo setup you emsdk_env first.
+Make sure to setup emsdk_env first.
 
 ```shell
 cd examples
