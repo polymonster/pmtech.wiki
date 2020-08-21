@@ -2,7 +2,7 @@ pmtech only needs minimal external dependencies, just a c++ compiler and python3
 
 ## Windows
 
-[vs2017](https://visualstudio.microsoft.com/vs/)  
+[vs2017](https://visualstudio.microsoft.com/vs/) or [vs2019](https://visualstudio.microsoft.com/vs/)  
 [python3](https://www.python.org/downloads/windows/)  
 
 ## MacOS / iOS
