@@ -24,9 +24,11 @@ cd pmtech
 
 ## Dependencies
 
-Windows users need [vcredist 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=40784) for the glsl/spirv validator.
+Python 3.0
 
-I you want to target Vulkan please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
+Windows users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=40784) for the glsl/spirv validator.
+
+If you want to target Vulkan please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
 
 If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org/docs/getting_started/index.html).
 
@@ -80,7 +82,7 @@ make config=release
 ```
 ___
 
-### Linux with makefiles with OpenGL  
+### Linux with makefiles and OpenGL  
 [![linux][1]][4]
 
 ```
@@ -91,7 +93,7 @@ make config=release
 ```
 ___
 
-### Windows for vs2017 with Direct3D11.  
+### Windows for visual studio with Direct3D11.  
 [![win32][5]][7]
 
 ```shell
@@ -100,7 +102,7 @@ pmbuild win32 -all
 ```
 ___
 
-### Windows for vs2017 with Vulkan.  
+### Windows for visual studio with Vulkan.  
 [![win32][10]][7]
 
 ```shell
@@ -109,7 +111,7 @@ pmbuild win32-vulkan -all
 ```
 ___
 
-### Windows for vs2017 with OpenGL.  
+### Windows for visual studio with OpenGL.  
 [![win32][11]][7]
 
 ```shell
@@ -119,15 +121,22 @@ pmbuild win32-gl -all
 ___
 
 **Note for windows users, if you see this message during the build:**
+
 ```shell
 "Cannot find 'vcvarsall.exe'"
-"Please enter the full path to the vc2017 installation directory containing vcvarsall.exe"
+"Please enter the full path to the vc installation directory containing vcvarsall.exe"
 ```
 
-You must have Visual Studio 2017 or 2019 installed, and paste the directory containing the vcvarsall.bat into the command prompt, you only need to do this the first time you build.
+You must have Visual Studio 2017 or 2019 installed, pmbuild will try and find visual studio installations and select the latest version of visual studio and windows sdk by default.
 
-You will also be prompted to set Windows SDK version on the first time you run.
+You can add a jsn member to the win32 build profile to force select a different visual studio version:
 
+```
+win32(base):
+{
+    vc_version: "latest", // supported options: latest, vs2017, vs2019
+}
+```
 ### iOS with Metal on macOS
 [![mac][12]][4]
 
