@@ -13,7 +13,7 @@
 
 ## Clone:
 
-pmtech requires some submodules of my other repositories, so clone with sub modules and update submodules from time to time.
+pmtech requires some git submodules, so clone with submodules or recursively and update submodules from time to time.
 
 ```shell
 git clone https://github.com/polymonster/pmtech.git
