@@ -24,7 +24,7 @@ cd pmtech
 
 ## Get Prerequisites
 
-
+Follow steps for the platforms you want to target [here](https://github.com/polymonster/pmtech/wiki/Prerequisites).
 
 ## Add pmtech to your path:
 
