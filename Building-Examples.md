@@ -20,7 +20,11 @@ git clone https://github.com/polymonster/pmtech.git
 git submodule init
 git submodule update
 cd pmtech
-``
+```
+
+## Get Prerequisites
+
+
 
 ## Add pmtech to your path:
 
