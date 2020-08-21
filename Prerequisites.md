@@ -5,7 +5,7 @@ pmtech only needs minimal external dependencies, just a c++ compiler and python3
 [vs2017](https://visualstudio.microsoft.com/vs/) or [vs2019](https://visualstudio.microsoft.com/vs/)  
 [python3](https://www.python.org/downloads/windows/)  
 
-Users who want to use OpenGL or Vulkan require vcredist 2013 for the glsl/spirv validator.
+Users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784) for the glsl/spirv validator.
 
 ## MacOS / iOS
 
