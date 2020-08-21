@@ -30,7 +30,7 @@ Follow steps for the platforms you want to target [here](https://github.com/poly
 
 For maximum convenience add pmtech to your path, to build we will use "pmbuild". You can use "../pmbuild" if you do not add pmtech to your path.
 
-**Recommendations**
+## Recommended Configurations
 
 pmtech has a number of platforms and rendering backends, for best results:
 
