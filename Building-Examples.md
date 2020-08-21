@@ -20,17 +20,7 @@ git clone https://github.com/polymonster/pmtech.git
 git submodule init
 git submodule update
 cd pmtech
-```
-
-## Dependencies
-
-Python 3.0
-
-Windows users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=40784) for the glsl/spirv validator.
-
-If you want to target Vulkan please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
-
-If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org/docs/getting_started/index.html).
+``
 
 ## Add pmtech to your path:
 
