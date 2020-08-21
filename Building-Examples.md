@@ -38,8 +38,12 @@ pmtech has a number of platforms and rendering backends, for best results:
 - **iOS** Metal API is now the only supported platform.  
 - **Windows** D3D11 with Shader Model 5.0 hardware is preferred, although shader model 3/4 and OpenGL also work.  
 - **Linux** OpenGL is currently the only supported platform, Vulkan is on it's way.  
-- **Vulkan** PC platform is working with majority of samples but it has some missing features.  
-- **OpenGL** Compute and Texture Cube Arrays are missing features.
+- **Metal** All samples run.
+- **Direct3D11** All samples run.
+- **Vulkan** platform is working with majority of samples but it has some missing features compared to Metal and Direct3D11.
+- **OpenGL** has most samples working, has some more limited compute functionality vs Metal and Direct3D11.
+- **Android** is still in early stages
+- **Web Assembly** has some early samples running, but will have limited feature set vs Metal and Direct3D11.
 
 ## Build the examples:
 
