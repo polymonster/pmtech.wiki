@@ -40,10 +40,10 @@ pmtech has a number of platforms and rendering backends, for best results:
 - **Linux** OpenGL is currently the only supported platform, Vulkan is on it's way.  
 - **Metal** All samples run.
 - **Direct3D11** All samples run.
-- **Vulkan** platform is working with majority of samples but it has some missing features compared to Metal and Direct3D11.
-- **OpenGL** has most samples working, has some more limited compute functionality vs Metal and Direct3D11.
-- **Android** is still in early stages
+- **Vulkan** Platform is working with majority of samples but it has some missing features compared to Metal and Direct3D11.
+- **OpenGL** Has all samples working if OpenGL 4.6 is available, otherwise some samples will not work.
 - **Web Assembly** has some early samples running, but will have limited feature set vs Metal and Direct3D11.
+- **Android** Is still in early stages, only basic project building is working.
 
 ## Build the examples:
 
