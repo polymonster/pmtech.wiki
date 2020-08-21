@@ -93,7 +93,7 @@ make config=release
 ```
 ___
 
-### Windows for visual studio with Direct3D11.  
+### Windows for Visual Studio with Direct3D11.  
 [![win32][5]][7]
 
 ```shell
@@ -102,7 +102,7 @@ pmbuild win32 -all
 ```
 ___
 
-### Windows for visual studio with Vulkan.  
+### Windows for Visual Studio with Vulkan.  
 [![win32][10]][7]
 
 ```shell
@@ -111,7 +111,7 @@ pmbuild win32-vulkan -all
 ```
 ___
 
-### Windows for visual studio with OpenGL.  
+### Windows for Visual Studio with OpenGL.  
 [![win32][11]][7]
 
 ```shell
@@ -120,7 +120,7 @@ pmbuild win32-gl -all
 ```
 ___
 
-**Note for windows users, if you see this message during the build:**
+**Note for Windows users, if you see this message during the build:**
 
 ```shell
 "Cannot find 'vcvarsall.exe'"
