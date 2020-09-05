@@ -47,7 +47,7 @@ pmtech has a number of platforms and rendering backends, for best results:
 
 ## Library dependencies:
 
-pmtech builds itself to use as part of the build process and bullet physics is built from source, other libraries may also be added to this pre-requisite stage. The first time you run build you need to run:
+pmtech builds itself to use as part of the build process and bullet physics is built from source, other libraries may also be added to this pre-build stage. The first time you run build you need to run:
 
 ```
 pmbuild <profile> -libs
@@ -55,7 +55,7 @@ pmbuild <profile> -libs
 
 ## Make and Run
 
-Once you have built the examples data and projects/makefiles for your target platforms you can make and run using pmbuild. This uses xcodebuild, msbuild, gnu make and emmake depending on your target platform.
+Once you have built the examples data and projects/makefiles for your target platforms, in addition to directly using xcode, visual studio or make, pmbuild configures these toolchains to use from the command line.
 
 ```
 pmbuild <profile> -make all
