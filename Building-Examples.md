@@ -45,6 +45,23 @@ pmtech has a number of platforms and rendering backends, for best results:
 - **Web Assembly** has some early samples running, but will have limited feature set vs Metal and Direct3D11.
 - **Android** Is still in early stages, only basic project building is working.
 
+## Library dependencies:
+
+pmtech builds itself to use as part of the build process and bullet physics is built from source, other libraries may also be added to this pre-requisite stage. The first time you run build you need to run:
+
+```
+pmbuild <profile> -libs
+```
+
+## Make and Run
+
+Once you have built the examples data and projects/makefiles for your target platforms you can make and run using pmbuild. This uses xcodebuild, msbuild, gnu make and emmake depending on your target platform.
+
+```
+pmbuild <profile> -make all
+pmbuild <profile> -run basic_traingle_d
+```
+
 ## Build the examples:
 
 ### macOS for Xcode with Metal  
@@ -52,6 +69,7 @@ pmtech has a number of platforms and rendering backends, for best results:
 
 ```
 cd pmtech/examples
+pmbuild mac -libs
 pmbuild mac -all 
 cd build/osx
 open examples_osx.xcworkspace
@@ -63,17 +81,19 @@ ___
 
 ```
 cd pmtech/examples
+pmbuild mac-gl -libs
 pmbuild mac-gl -all 
 cd build/osx
 open examples_osx.xcworkspace
 ```
 ___
 
-### macOS from the command line.  
+### macOS with makefiles
 [![mac][2]][4]
 
 ```shell
 cd examples
+pmbuild mac-ci -libs
 pmbuild mac-ci -all
 cd build/osx
 make config=release
@@ -85,6 +105,7 @@ ___
 
 ```
 cd examples
+pmbuild linux -libs
 pmbuild linux -all
 cd build/linux
 make config=release
@@ -96,6 +117,7 @@ ___
 
 ```shell
 cd examples
+pmbuild win32 -libs
 pmbuild win32 -all
 ```
 ___
@@ -105,6 +127,7 @@ ___
 
 ```shell
 cd examples
+pmbuild win32-vulkan -libs
 pmbuild win32-vulkan -all
 ```
 ___
@@ -114,6 +137,7 @@ ___
 
 ```shell
 cd examples
+pmbuild win32-gl -libs
 pmbuild win32-gl -all
 ```
 ___
@@ -148,7 +172,8 @@ open examples.xcworkspace
 ### Android on MacOS or win32 from a MinGW terminal
 ```shell
 cd examples
-../pmbuild android
+pmbuild android -libs
+pmbuild android -all
 cd build/android
 open in android studio
 ```
@@ -159,7 +184,8 @@ Make sure to setup emsdk_env first.
 
 ```shell
 cd examples
-../pmbuild web
+pmbuild <win32/mac/linux> -libs
+pmbuild web -all
 cd build/web
 emmake make 
 ```
