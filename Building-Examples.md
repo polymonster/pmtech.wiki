@@ -164,7 +164,8 @@ win32(base):
 
 ```shell
 cd examples
-../pmbuild ios
+pmbuild ios -libs
+pmbuild ios
 cd build/ios
 open examples.xcworkspace
 ```
