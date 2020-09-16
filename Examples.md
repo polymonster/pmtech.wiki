@@ -42,7 +42,7 @@ You can check out the live WebGL examples [here](https://www.polymonster.co.uk/w
 36. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
 37. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
 38. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
-39. [Global Illumination[(https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
+39. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
 40. Compute Demo (work in progress)..
 41. IK (work in progress)..
 
