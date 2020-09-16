@@ -1,5 +1,7 @@
 The example projects slowly introduce engine features and also act as unit tests for specific functionality across all platforms.  
 
+You can check out the live WebGL examples [here](https://www.polymonster.co.uk/webgl-demos).
+
 ### Contents
 
 1. [Empty Project](https://github.com/polymonster/pmtech/wiki/Examples#empty-project)
@@ -40,8 +42,9 @@ The example projects slowly introduce engine features and also act as unit tests
 36. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
 37. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
 38. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
-39. Compute Demo (work in progress)..
-40. IK (work in progress)..
+39. [Global Illumination[(https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
+40. Compute Demo (work in progress)..
+41. IK (work in progress)..
 
 ### Empty Project
 
@@ -404,3 +407,5 @@ Shadow volume extrusion is done in a vertex shader with a pre-computed edge mesh
 pmfx introduces "template" and "abstract" view types where the abstract view can be used to render template views multiple times.
 
 This sample also acts a good unit test for the rendering backends and a workout for the stencil buffer which I often find to be an overlooked hardware feature these days.
+
+### Global Illumination
