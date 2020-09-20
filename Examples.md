@@ -1,6 +1,6 @@
 The example projects slowly introduce engine features and also act as unit tests for specific functionality across all platforms.  
 
-You can check out the live WebGL examples [here](https://www.polymonster.co.uk/webgl-demos).
+You can check out the live WebAssembly/WebGL examples [here](https://www.polymonster.co.uk/webgl-demos).
 
 ### Contents
 
@@ -345,8 +345,7 @@ The post processing sample builds upon the systems explained in the data driven 
 - [dynamic_cubemap.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/dynamic_cubemap/dynamic_cubemap.cpp)
 - [pmfx_demo.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/dynamic_cubemap.jsn)
 
-[<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/dynamic-cubemap.gif" width="1280" />](https://github.com/polymonster/pmtech/blob/master/examples/code/dynamic_cubemap/dynamic_cubemap.cpp)
-
+[!Dynamic Cubemap](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/dynamic_cubemap.jpg)
 Uses pmfx to quickly setup multiple render passes of a scene into the faces of a 2 Cubemap textures. The dynamic Cubemap textures are then applied to spheres which move around the scene, the camera for the Cubemap rendering is positioned at the centre of each sphere.
 
 ### Signed Distance Field Shadows 
