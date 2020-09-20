@@ -82,8 +82,7 @@ Builds on top of the features introduced in the previous sample and introduces: 
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/basic_compute/basic_compute.cpp)
 
-![Basic Compute](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/basic-compute.jpg)
-
+![Basic Compute](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/basic_compute.jpg)
 Set's up a basic compute pipeline which takes a read-write texture and converts the RGB input into a greyscale output. Currently compute is only supported on the Metal and D3D11 rendering path because of the lack of compute on OpenGL for MacOS.
 
 ### Render Target
@@ -123,7 +122,7 @@ Simple demonstration / test of a texture array, the array texture is generated i
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/debug_text/debug_text.cpp)
 
-![Debug Text](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/debug-text.jpg)
+![Debug Text](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/debug_text.jpg)
 
 Draws debug text to the screen, introduces new rendering functionality of gpu buffer update, constant buffers and constant buffer binding.
 
@@ -131,7 +130,7 @@ Draws debug text to the screen, introduces new rendering functionality of gpu bu
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/buffer_multi_update/buffer_multi_update.cpp)
 
-![Buffer multi update](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/buffer_multi_update.png)
+![Buffer multi update](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/buffer_multi_update.jpg)
 
 This example is to test graphics API backend conformance. If the test passes you will see 4 different coloured quads, if the test fails you will only be able to see 1 quad.
 
@@ -163,7 +162,7 @@ Implementation of the legendary dear imgui. This sample also introduces blend st
 - [blend_modes.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/blend_modes/blend_modes.cpp)
 - [blend_modes.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/blend_modes.jsn)
 
-![Blend Modes](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/blend_modes.png)
+![Blend Modes](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/blend_modes.jpg)
 
 Provides a test bed for different blend modes. The application is configured using a pmfx config, which is used to supply different blend modes and render passes to render 2 images on top of each other. This test is useful to ensure all rendering backend blend modes are implemented correctly.
 
@@ -171,7 +170,7 @@ Provides a test bed for different blend modes. The application is configured usi
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/texture_formats/texture_formats.cpp)
 
-![Texture Formats](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/texture_formats.png)
+![Texture Formats](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/texture_formats.jpg)
 
 Loads and renders different texture formats which have been exported using texturec in the build pipeline. Some texture formats differ from platform to platform and are excluded by using the pen::renderer caps of the current platform. This sample also serves as a good starting point for the implementation of new texture format support in lower level graphics api's.
 
