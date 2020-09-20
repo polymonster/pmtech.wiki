@@ -56,7 +56,7 @@ The first sample shows how to hook yourself into the pmtech entry point and crea
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/clear/clear.cpp)
 
-![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/clear.png)
+![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/clear.jpg)
 
 Very basic sample just shows the bare minimum rendering code required to bind the back buffer and clear it.
 
@@ -74,7 +74,7 @@ All render states and resources are created through create functions which retur
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/basic_texture/basic_texture.cpp)
 
-![Basic Texture](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/basic_texture.png)
+![Basic Texture](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/basic_texture.jpg)
 
 Builds on top of the features introduced in the previous sample and introduces: texture loading, sampler states, texture binding, index buffer and draw indexed draw call.
 
@@ -82,7 +82,7 @@ Builds on top of the features introduced in the previous sample and introduces: 
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/basic_compute/basic_compute.cpp)
 
-![Basic Compute](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/basic-compute.png)
+![Basic Compute](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/basic-compute.jpg)
 
 Set's up a basic compute pipeline which takes a read-write texture and converts the RGB input into a greyscale output. Currently compute is only supported on the Metal and D3D11 rendering path because of the lack of compute on OpenGL for MacOS.
 
@@ -90,7 +90,7 @@ Set's up a basic compute pipeline which takes a read-write texture and converts 
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target/render_target.cpp)
 
-![Render Target](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/render_target.png)
+![Render Target](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/render_target.jpg)
 
 Draws a triangle into a render target and then draws the render target into the backbuffer, introduces the new renderering features: render target creation and binding.
 
@@ -98,7 +98,7 @@ Draws a triangle into a render target and then draws the render target into the 
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/depth_test/depth_test.cpp)
 
-![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/depth_test.png)
+![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/depth_test.jpg)
 
 Draws 2 triangles in front to back order and uses the depth test to correctly draw the teal triangle behind the gold one, without a working depth test the gold triangle would not be seen, this sample uses the back buffers depth buffer which is part of the swap chain.
 
@@ -106,7 +106,7 @@ Draws 2 triangles in front to back order and uses the depth test to correctly dr
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/depth_texture/depth_texture.cpp)
 
-![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/depth_texture.png)
+![Depth Test](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/depth_texture.jpg)
 
 Using similar code to the render target sample, this sample instead renders the triangle into a depth stencil target which is then rendered to the screen as a texture. This ensures that all rendering back-ends can create depth stencil targets and the perform the associated steps to setup resource views or image views so the depth values can be read in a shader.
 
@@ -123,7 +123,7 @@ Simple demonstration / test of a texture array, the array texture is generated i
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/debug_text/debug_text.cpp)
 
-![Debug Text](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/debug-text.png)
+![Debug Text](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/debug-text.jpg)
 
 Draws debug text to the screen, introduces new rendering functionality of gpu buffer update, constant buffers and constant buffer binding.
 
@@ -408,4 +408,8 @@ pmfx introduces "template" and "abstract" view types where the abstract view can
 
 This sample also acts a good unit test for the rendering backends and a workout for the stencil buffer which I often find to be an overlooked hardware feature these days.
 
-### Global Illumination
+### Global Illumination / Temporal AA
+
+<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/gi_demo.gif" width="1280" />
+
+Realtime global illumination achieved by rendering shadow maps with colour information and then projecting the shadow map into voxels stored in a 3D texture using a compute shader, mip maps are generated for the the 3D texture and then 3D texture is cone traced in real time to evaluate incoming irradiance. Stochastic sampling is used for the rays that are cone traced which results in a noisy image, temporal AA is used to smooth this out and allow for wider GI distributions. 
