@@ -186,7 +186,7 @@ Renders some cube meshes with different raster states: back-face, front-face and
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_buffer/stencil_buffer.cpp)
 
-![Stencil Buffer](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/stencil-buffer.png)
+![Stencil Buffer](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/stencil_buffer.jpg)
 
 Very basic sample to test stencil buffer, the back buffer stencil value is cleared to 0x22 and then a draw called is made using stencil test equal to ref 0x22. This will simply test the stencil buffer can be cleared and tested against.
 
@@ -197,7 +197,7 @@ Very basic sample to test stencil buffer, the back buffer stencil value is clear
 - [msaa_resolve.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/msaa_resolve.jsn)
 - [msaa_resolve.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/msaa_resolve.pmfx)
 
-![MSAA Resolve](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/msaa-resolve.png)
+![MSAA Resolve](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/msaa_resolve.jpg)
 
 Demonstrates how pmfx views can choose to resolve their render targets after rendering is complete. The sample shows that a colour target can be resolve with average, depth buffer with max and an additional render target with a custom shader technique that applies gradient and swaps colours. 
 
@@ -207,7 +207,7 @@ Demonstrates how pmfx views can choose to resolve their render targets after ren
 - [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
 - [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
 
-![Render Target Mip Maps](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/render-target-mip-maps.png)
+![Render Target Mip Maps](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/render_target_mip_maps.jpg)
 
 Renders a simple scene into a render target and automatically generates mip maps for the render target. Uses glGenerateMipMap, mtlblitcommandencoder and GenerateMips (D3D11).
 
@@ -277,7 +277,7 @@ Demonstrates variable number of shadow maps via texture arrays. Orthogonal direc
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/volume_texture/volume_texture.cpp)
 
-![Volume Texture](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/volume_texture.png)
+![Volume Texture](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/volume_texture.jpg)
 
 Procedurally creates a 3D volume texture and renders it using ray marching.
 
@@ -408,6 +408,10 @@ pmfx introduces "template" and "abstract" view types where the abstract view can
 This sample also acts a good unit test for the rendering backends and a workout for the stencil buffer which I often find to be an overlooked hardware feature these days.
 
 ### Global Illumination / Temporal AA
+
+- [global_illumination.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/global_illumination/global_illumination.cpp)
+- [editor_renderer.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/editor_renderer.jsn)
+- [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 
 <img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/gi_demo.gif" width="1280" />
 
