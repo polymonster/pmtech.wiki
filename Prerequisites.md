@@ -1,9 +1,13 @@
-pmtech only needs minimal external dependencies, just a c++ compiler and python3.
+pmtech only needs minimal external dependencies, just a c++ compiler and python3 and python cryptography dependency.
 
 ## Windows
 
 [vs2017](https://visualstudio.microsoft.com/vs/) or [vs2019](https://visualstudio.microsoft.com/vs/)  
 [python3](https://www.python.org/downloads/windows/)  
+
+```
+py -3 -m pip install cryptography
+```
 
 Users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784) for the glsl/spirv validator.
 
@@ -17,6 +21,7 @@ or clang or gcc.
 
 ```
 brew install python3
+python3 -m pip install cryptography
 ```
 
 ## Linux
@@ -25,6 +30,7 @@ brew install python3
 sudo apt-get install python3
 sudo apt-get install libglew-dev
 sudo apt-get install gcc-7 g++-7
+python3 -m pip install cryptography
 ```
 
 or clang.
