@@ -20,31 +20,32 @@ You can check out the live WebAssembly/WebGL examples [here](https://www.polymon
 14. [Blend Modes](https://github.com/polymonster/pmtech/wiki/Examples#blend-modes)
 15. [Texture Formats](https://github.com/polymonster/pmtech/wiki/Examples#texture-formats)
 16. [Rasterizer State](https://github.com/polymonster/pmtech/wiki/Examples#rasterizer-state)
-17. [Stencil Buffer](https://github.com/polymonster/pmtech/wiki/Examples#stencil-buffer)
-18. [MSAA Resolve](https://github.com/polymonster/pmtech/wiki/Examples#msaa-resolve)
-19. [Render Target Mip Maps](https://github.com/polymonster/pmtech/wiki/Examples#render-target-mip-maps)
-20. [Play Sound](https://github.com/polymonster/pmtech/wiki/Examples#play-sound)
-21. [Audio Player](https://github.com/polymonster/pmtech/wiki/Examples#audio-player)
-22. [Shader Toy](https://github.com/polymonster/pmtech/wiki/Examples#shader-toy)
-23. [Rigid Body Primitives](https://github.com/polymonster/pmtech/wiki/Examples#rigid-body-primitives)
-24. [Physics Constraints](https://github.com/polymonster/pmtech/wiki/Examples#physics-constraints)
-25. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
-26. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
-27. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
-28. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
-29. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
-30. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
-21. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
-32. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
-33. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
-34. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
-35. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
-36. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
-37. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
-38. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
-39. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
-40. Compute Demo (work in progress)..
-41. IK (work in progress)..
+17. [Geometry Primitives](https://github.com/polymonster/pmtech/wiki/Examples#geometry-primitives)
+18. [Stencil Buffer](https://github.com/polymonster/pmtech/wiki/Examples#stencil-buffer)
+19. [MSAA Resolve](https://github.com/polymonster/pmtech/wiki/Examples#msaa-resolve)
+20. [Render Target Mip Maps](https://github.com/polymonster/pmtech/wiki/Examples#render-target-mip-maps)
+21. [Play Sound](https://github.com/polymonster/pmtech/wiki/Examples#play-sound)
+22. [Audio Player](https://github.com/polymonster/pmtech/wiki/Examples#audio-player)
+23. [Shader Toy](https://github.com/polymonster/pmtech/wiki/Examples#shader-toy)
+24. [Rigid Body Primitives](https://github.com/polymonster/pmtech/wiki/Examples#rigid-body-primitives)
+25. [Physics Constraints](https://github.com/polymonster/pmtech/wiki/Examples#physics-constraints)
+26. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
+27. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
+28. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
+29. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
+30. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
+31. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
+32. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
+33. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
+34. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
+35. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
+36. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
+37. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
+38. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
+39. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
+40. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
+41. Compute Demo (work in progress)..
+42. IK (work in progress)..
 
 ### Empty Project
 
@@ -182,13 +183,21 @@ Loads and renders different texture formats which have been exported using textu
 
 Renders some cube meshes with different raster states: back-face, front-face and no-face culling plus wireframe fill mode to test rasteriser state across different platforms.
 
-### Stencil Buffer
+### Rasterizer State
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_buffer/stencil_buffer.cpp)
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/rasterizer_state/rasterizer_state.cpp)
 
-![Stencil Buffer](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/stencil_buffer.jpg)
+![Rasterizer State](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rasterizer-state.png)
 
-Very basic sample to test stencil buffer, the back buffer stencil value is cleared to 0x22 and then a draw called is made using stencil test equal to ref 0x22. This will simply test the stencil buffer can be cleared and tested against.
+Renders some cube meshes with different raster states: back-face, front-face and no-face culling plus wireframe fill mode to test rasteriser state across different platforms.
+
+### Geometry Primitives
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/geometry_primitives/geometry_primitives.cpp)
+
+![Geometry Primitives](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/geometry_primitives.jpg)
+
+Renders built in primitives, these can also be used as physics collision volumes.
 
 ### MSAA Resolve
 
