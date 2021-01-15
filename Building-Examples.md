@@ -58,8 +58,8 @@ pmbuild <profile> -libs
 Once you have built the examples data and projects/makefiles for your target platforms, in addition to directly using xcode, visual studio or make, pmbuild configures these toolchains to use from the command line.
 
 ```
-pmbuild <profile> -make all
-pmbuild <profile> -run basic_traingle_d
+pmbuild <profile> make all
+pmbuild <profile> launch basic_traingle_d
 ```
 
 ## Build the examples:
