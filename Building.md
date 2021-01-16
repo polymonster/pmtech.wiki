@@ -14,10 +14,11 @@
 To build pmtech for different platforms [pmbuild](https://github.com/polymonster/pmbuild) is used to generate projects/makefiles, game ready data and also build code from the command line. pmbuild originated in pmtech but has since moved to it's own repository which contains more detailed [documentation](https://github.com/polymonster/pmbuild). You can run pmbuild from the pmtech directory, or if you add the pmtech directory to your path this will allow you to simply run `pmbuild`.
 
 1. [Prerequisites](https://github.com/polymonster/pmtech/wiki/Building#prerequisites)
-2. [Building Examples](https://github.com/polymonster/pmtech/wiki/Building#building-examples)
-3. [Building Tools](https://github.com/polymonster/pmtech/wiki/Building#building-tools)
-4. [Live Coding](https://github.com/polymonster/pmtech/wiki/Building#live-coding)
-5. [Builds](https://github.com/polymonster/pmtech/wiki/Building#builds)
+2. [Cloning](https://github.com/polymonster/pmtech/wiki/Building#cloning)
+3. [Building Examples](https://github.com/polymonster/pmtech/wiki/Building#building-examples)
+4. [Building Tools](https://github.com/polymonster/pmtech/wiki/Building#building-tools)
+5. [Live Coding](https://github.com/polymonster/pmtech/wiki/Building#live-coding)
+6. [Builds](https://github.com/polymonster/pmtech/wiki/Building#builds)
 
 # Prerequisites
 
@@ -70,6 +71,20 @@ If you want to target Vulkan please ensure you have the [Vulkan SDK](https://www
 ## Web Assembly
 
 If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org).
+
+# Cloning
+
+pmtech uses submodules so please ensure to clone recursively:
+
+```
+git clone https://github.com/polymonster/pmtech.git --recursive
+```
+
+From time to time submodules may be updated or new ones may be added you can update and init submodules as follows:
+
+```
+git submodule update --init --recursive
+```
 
 # Building Examples
 
