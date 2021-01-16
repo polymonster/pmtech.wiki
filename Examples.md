@@ -113,11 +113,11 @@ Using similar code to the render target sample, this sample instead renders the 
 ### Texture Array
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/texture_array/texture_array.cpp)  
-[texture export](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/zombie.cont/export.jsn)
+[zombie/export.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/zombie/export.jsn)
 
 ![Texture Array](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/texture-array.gif)
 
-Simple demonstration / test of a texture array, the array texture is generated in the pmbuild pipeline from a container folder (zombie.cont) with individual images. The images in the folder are sorted by name and packed into a texture array.
+Simple demonstration / test of a texture array, the array texture is generated in the pmbuild pipeline from a container folder with an `export.jsn` file containing individual images. The images in the folder are sorted by name and packed into a texture array.
 
 ### Debug Text
 
