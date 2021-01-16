@@ -1,3 +1,16 @@
+[1]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/1
+[2]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/2
+[3]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/3
+[4]: https://travis-ci.org/polymonster/pmtech
+[5]: https://ci.appveyor.com/api/projects/status/5n3aguiq1ppjrhws?svg=true 
+[6]: https://ci.appveyor.com/api/projects/status/9vecuh6cvoq1anuv?svg=true 
+[7]: https://ci.appveyor.com/project/polymonster/pmtech
+[8]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/5
+[9]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/6
+[10]: https://ci.appveyor.com/api/projects/status/x2k1auhbqivo7ugk?svg=true
+[11]: https://ci.appveyor.com/api/projects/status/gff2joyg6h6jj72p?svg=true
+[12]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
+
 To build pmtech for different platforms pmbuild is used to generate projects/makefiles, game ready data and also build code from the command line. pmbuild originated in pmtech but has since moved to it's own repository which contains more detailed documentation.
 
 1. Prerequisites
@@ -73,7 +86,174 @@ Choose a build profile you want to build for and on the first run also supply `-
 pmbuild <profile> -libs -all
 ```
 
-After the first time building you should not need to supply `-libs` again unless the libraries need updating.
+After the first time building you should not need to supply `-libs` again unless the libraries need updating. 
+
+Once built, Xcode workspaces, Visual Studio solutions or make files will be generated in the `examples/build` folder.
+
+You can build the examples from the command line as follows:
+
+```
+pmbuild make <profile> all
+```
+
+When running `pmbuild make` you will be using a platform specific toolchain so can supply any specific arguments as well. Some common examples:
+
+msbuild
+```
+pmbuild make win32 all /p:Platform=x64 /p:Configuration=Release
+```
+
+xcodebuild
+```
+pmbuild make mac all -Configuration=Release
+```
+
+make/emmake
+```
+pmbuild make linux all config=release
+```
+
+To see help for the associated toolchain with a profile:
+
+```
+pmbuild make <profile> -help
+```
+
+You can run and launch the example tests as follows:
+
+```
+pmbuild make <profile> all -test
+```
+
+### macOS for Xcode with Metal  
+[![mac][3]][4]
+
+```
+cd pmtech/examples
+pmbuild mac -libs -all
+cd build/osx
+open examples_osx.xcworkspace
+```
+___
+
+### macOS for Xcode with OpenGL  
+[![mac][2]][4]
+
+```
+cd pmtech/examples
+pmbuild mac-gl -libs -all
+cd build/osx
+open examples_osx.xcworkspace
+```
+___
+
+### macOS with makefiles
+[![mac][2]][4]
+
+```shell
+cd examples
+pmbuild mac-ci -libs -all
+cd build/osx
+make config=release
+```
+___
+
+### Linux with makefiles and OpenGL  
+[![linux][1]][4]
+
+```
+cd examples
+pmbuild linux -libs -all
+cd build/linux
+make config=release
+```
+___
+
+### Windows for Visual Studio with Direct3D11.  
+[![win32][5]][7]
+
+```shell
+cd examples
+pmbuild win32 -libs -all
+```
+___
+
+### Windows for Visual Studio with Vulkan.  
+[![win32][10]][7]
+
+```shell
+cd examples
+pmbuild win32-vulkan -libs -all
+```
+___
+
+### Windows for Visual Studio with OpenGL.  
+[![win32][11]][7]
+
+```shell
+cd examples
+pmbuild win32-gl -libs -all
+```
+___
+
+**Note for Windows users, if you see this message during the build:**
+
+```shell
+"Cannot find 'vcvarsall.exe'"
+"Please enter the full path to the vc installation directory containing vcvarsall.exe"
+```
+
+You must have Visual Studio 2017 or 2019 installed, pmbuild will try and find visual studio installations and select the latest version of visual studio and windows sdk by default.
+
+You can add a jsn member to the win32 build profile to force select a different visual studio version:
+
+```
+win32(base):
+{
+    vc_version: "latest", // supported options: latest, vs2017, vs2019
+}
+```
+### iOS with Metal on macOS
+[![mac][12]][4]
+
+```shell
+cd examples
+pmbuild ios -libs -all
+cd build/ios
+open examples.xcworkspace
+```
+
+### Android on MacOS or win32 from a MinGW terminal
+```shell
+cd examples
+pmbuild android -libs -all
+cd build/android
+open in android studio
+```
+
+### Web Assembly via Emscripten
+
+Make sure to setup emsdk_env first.
+
+```shell
+cd examples
+pmbuild <win32/mac/linux> -libs
+pmbuild web -all
+cd build/web
+emmake make 
+```
+
+## Building Tools
+
+pmtech contains a tools project which contains a mesh optimised and a graphical editor, to build these use the same process as building the examples but instead navigate to `pmtech/tools`:
+
+```
+pmbuild <profile>-editor
+```
+
+## Live coding with dynamically reloaded c++
+
+From within the pmtech tools solution or workspace, build and run pmtech_editor. Edit code in live_lib.cpp and then build the live_lib project inside the tools solution. Code changes will be dynamically reloaded for rapid development.
 
 
 
