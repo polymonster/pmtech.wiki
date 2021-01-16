@@ -351,7 +351,7 @@ Uses vertex stream out (d3d) or transform feedback (opengl) to demonstrate how t
 - [common.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/common.jsn)
 - [editor_renderer.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/editor_renderer.jsn)
 - [deferred_renderer.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/deferred_renderer.jsn)
-- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx/pmfx.h)
+- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/core/pmfx.h)
 - [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 - [deferred_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/deferred_render.pmfx)
 
@@ -365,7 +365,7 @@ The sample can render entities in the component entity system with 100 lights in
 - [post_process.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
 - [pp_demo.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/pp_demo.jsn)
 - [post_processing.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/post_processing/post_processing.cpp)
-- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx/pmfx.h)
+- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/core/pmfx.h)
 
 [![Post Processing](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/post-pro.gif)](https://github.com/polymonster/pmtech/blob/master/examples/code/post_processing/post_processing.cpp)
 
