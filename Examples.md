@@ -24,28 +24,30 @@ You can check out the live WebAssembly/WebGL examples [here](https://www.polymon
 18. [Stencil Buffer](https://github.com/polymonster/pmtech/wiki/Examples#stencil-buffer)
 19. [MSAA Resolve](https://github.com/polymonster/pmtech/wiki/Examples#msaa-resolve)
 20. [Render Target Mip Maps](https://github.com/polymonster/pmtech/wiki/Examples#render-target-mip-maps)
-21. [Play Sound](https://github.com/polymonster/pmtech/wiki/Examples#play-sound)
-22. [Audio Player](https://github.com/polymonster/pmtech/wiki/Examples#audio-player)
-23. [Shader Toy](https://github.com/polymonster/pmtech/wiki/Examples#shader-toy)
-24. [Rigid Body Primitives](https://github.com/polymonster/pmtech/wiki/Examples#rigid-body-primitives)
-25. [Physics Constraints](https://github.com/polymonster/pmtech/wiki/Examples#physics-constraints)
-26. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
-27. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
-28. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
-29. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
-30. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
-31. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
-32. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
-33. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
-34. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
-35. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
-36. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
-37. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
-38. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
-39. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
-40. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
-41. Compute Demo (work in progress)..
-42. IK (work in progress)..
+21. [Multiple Render Targets](https://github.com/polymonster/pmtech/wiki/Examples#multiple-render-targets)
+22. [Single Shadow](https://github.com/polymonster/pmtech/wiki/Examples#single-shadow)
+23. [Play Sound](https://github.com/polymonster/pmtech/wiki/Examples#play-sound)
+24. [Audio Player](https://github.com/polymonster/pmtech/wiki/Examples#audio-player)
+25. [Shader Toy](https://github.com/polymonster/pmtech/wiki/Examples#shader-toy)
+26. [Rigid Body Primitives](https://github.com/polymonster/pmtech/wiki/Examples#rigid-body-primitives)
+27. [Physics Constraints](https://github.com/polymonster/pmtech/wiki/Examples#physics-constraints)
+28. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
+29. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
+30. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
+31. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
+32. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
+33. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
+34. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
+35. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
+36. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
+37. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
+38. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
+39. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
+40. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
+41. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
+42. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
+43. Compute Demo (work in progress)..
+44. IK (work in progress)..
 
 ### Empty Project
 
@@ -191,6 +193,15 @@ Renders some cube meshes with different raster states: back-face, front-face and
 
 Renders built in primitives, these can also be used as physics collision volumes.
 
+### Stencil Buffer
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/stencil_buffer/stencil_buffer.cpp)
+[stencil_buffer.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/stencil_buffer.jsn)
+
+![Stencil Buffer](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/stencil_buffer.jpg)
+
+Very simple stencil buffer example, clears the stencil buffer to 0x22 and renders a cube with stencil ref as 0x22, render passes are configured in `stencil_buffer.jsn`.
+
 ### MSAA Resolve
 
 #### Source
@@ -206,11 +217,27 @@ Demonstrates how pmfx views defined in `masa_resolve.jsn` can choose to resolve 
 
 #### Source
 - [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
-- [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
+- [render_target_mip_maps.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
 
 ![Render Target Mip Maps](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/render_target_mip_maps.jpg)
 
 Renders a simple scene into a render target and automatically generates mip maps for the render target. Uses glGenerateMipMap, mtlblitcommandencoder and GenerateMips (D3D11).
+
+### Multiple Render targets
+
+#### Source
+- [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
+- [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
+
+![Multiple Render targets](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/multiple_render_targets.jpg)
+
+### Single Shadow
+
+#### Source
+- [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
+- [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
+
+![Single Shadow](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/single_shadow.jpg)
 
 ### Play Sound
 
