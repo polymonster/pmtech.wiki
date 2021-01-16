@@ -19,15 +19,56 @@ To build pmtech for different platforms pmbuild is used to generate projects/mak
 4. Building Tools
 5. Live coding with dynamically reloaded c++
 
-## Prerequisites
+# Prerequisites
 
-Please 
+pmtech only needs minimal external dependencies, just a c++ compiler and python3.
 
-## Setup pmbuild
+## Windows
+
+[vs2017](https://visualstudio.microsoft.com/vs/) or [vs2019](https://visualstudio.microsoft.com/vs/)  
+[python3](https://www.python.org/downloads/windows/)  
+
+Users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784) for the glsl/spirv validator.
+
+## macOS / iOS
+
+[Xcode](https://itunes.apple.com/gb/app/xcode/id497799835?mt=12)
+
+or clang or gcc.
+
+[homebrew](https://brew.sh)
+
+```
+brew install python3
+```
+
+## Linux
+
+```
+sudo apt-get install python3
+sudo apt-get install libglew-dev
+sudo apt-get install gcc-7 g++-7
+```
+
+or clang.
+
+## Android
+
+[Android Studio](https://developer.android.com/studio/?gclid=Cj0KCQiA68bhBRCKARIsABYUGifSXyDGkxOHNCT-eHqLSksDztpMrmLhRqOciHSoI9PxQ2A-hGfBLwMaAqA9EALw_wcB)
+
+## Vulkan
+
+If you want to target Vulkan please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
+
+## Web Assembly
+
+If you want to target Web Assembly you will need to install and configure the Emscripten SDK.
+
+# Setup pmbuild
 
 You can run pmbuild from the pmtech directory, or if you add the pmtech directory to your path this will allow you to simply run `pmbuild`
 
-## Building Examples
+# Building Examples
 
 Navigate to the pmtech/examples directory:
 
@@ -80,6 +121,8 @@ profiles:
         tools_help
 ```
 
+## Building projects and data
+
 Choose a build profile you want to build for and on the first run also supply `-libs` this will build third party library dependencies from source.
 
 ```
@@ -90,7 +133,9 @@ After the first time building you should not need to supply `-libs` again unless
 
 Once built, Xcode workspaces, Visual Studio solutions or make files will be generated in the `examples/build` folder.
 
-You can build the examples from the command line as follows:
+## Building code
+
+you can build code using xcode or visual studio, but you can build also the examples from the command line using `pmbuild make` as follows:
 
 ```
 pmbuild make <profile> all
@@ -119,11 +164,15 @@ To see help for the associated toolchain with a profile:
 pmbuild make <profile> -help
 ```
 
+## Running Tests
+
 You can run and launch the example tests as follows:
 
 ```
 pmbuild make <profile> all -test
 ```
+
+## Examples 
 
 ### macOS for Xcode with Metal  
 [![mac][3]][4]
