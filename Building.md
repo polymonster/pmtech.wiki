@@ -31,9 +31,7 @@ Users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.micro
 
 ## macOS / iOS
 
-[Xcode](https://itunes.apple.com/gb/app/xcode/id497799835?mt=12)
-
-or clang or gcc.
+[Xcode](https://itunes.apple.com/gb/app/xcode/id497799835?mt=12), clang or gcc.
 
 [homebrew](https://brew.sh)
 
@@ -57,11 +55,11 @@ or clang.
 
 ## Vulkan
 
-If you want to target Vulkan please ensure you have the vulkan sdk installed and the VK_SDK_PATH variable is set if you wish to use the vulkan implementation.
+If you want to target Vulkan please ensure you have the [Vulkan SDK](https://www.lunarg.com/vulkan-sdk/) installed and the VK_SDK_PATH variable is set.
 
 ## Web Assembly
 
-If you want to target Web Assembly you will need to install and configure the Emscripten SDK.
+If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org).
 
 # Building Examples
 
@@ -136,27 +134,27 @@ you can build code using xcode or visual studio, but you can build also the exam
 pmbuild make <profile> all
 ```
 
-When running `pmbuild make` you will be using a platform specific toolchain so can supply any specific arguments as well. Some common examples:
+When running `pmbuild make` you will be using a platform specific toolchain so can supply any specific arguments as well. To see help for the associated toolchain with a profile:
 
-msbuild
+```
+pmbuild make <profile> -help
+```
+
+## Examples
+
+### msbuild
 ```
 pmbuild make win32 all /p:Platform=x64 /p:Configuration=Release
 ```
 
-xcodebuild
+### xcodebuild
 ```
 pmbuild make mac all -Configuration=Release
 ```
 
-make/emmake
+### make/emmake
 ```
 pmbuild make linux all config=release
-```
-
-To see help for the associated toolchain with a profile:
-
-```
-pmbuild make <profile> -help
 ```
 
 ## Running Tests
@@ -249,14 +247,6 @@ ___
 
 You must have Visual Studio 2017 or 2019 installed, pmbuild will try and find visual studio installations and select the latest version of visual studio and windows sdk by default.
 
-You can add a jsn member to the win32 build profile to force select a different visual studio version:
-
-```
-win32(base):
-{
-    vc_version: "latest", // supported options: latest, vs2017, vs2019
-}
-```
 ### iOS with Metal on macOS
 [![mac][12]][4]
 
