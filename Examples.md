@@ -165,7 +165,7 @@ Implementation of the legendary dear imgui. This sample also introduces blend st
 
 ![Blend Modes](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/blend_modes.jpg)
 
-Provides a test bed for different blend modes. The application is configured using a pmfx config, which is used to supply different blend modes and render passes to render 2 images on top of each other. This test is useful to ensure all rendering backend blend modes are implemented correctly.
+Provides a test bed for different blend modes. The application is configured using a pmfx config `blend_modes.jsn`, which is used to supply different blend modes and render passes to render 2 images on top of each other. This test is useful to ensure all rendering backend blend modes are implemented correctly.
 
 ### Texture Formats
 
@@ -208,7 +208,7 @@ Renders built in primitives, these can also be used as physics collision volumes
 
 ![MSAA Resolve](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/msaa_resolve.jpg)
 
-Demonstrates how pmfx views can choose to resolve their render targets after rendering is complete. The sample shows that a colour target can be resolve with average, depth buffer with max and an additional render target with a custom shader technique that applies gradient and swaps colours. 
+Demonstrates how pmfx views defined in `masa_resolve.jsn` can choose to resolve their render targets after rendering is complete. The sample shows that a colour target can be resolve with average, depth buffer with max and an additional render target with a custom shader technique that applies gradient and swaps colours. 
 
 ### Render Target Mip Maps
 
