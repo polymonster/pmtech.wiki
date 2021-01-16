@@ -2,8 +2,6 @@
  
 Header files keep nice clean minimal procedural interfaces and cpp files hide the implementations, for this reason hopefully looking in the header files should provide decent code documentation through comments and clearly named functions.
 
-There is a [clang format](https://github.com/polymonster/pmtech/blob/master/.clang-format) for consistent style.
-
 Other key points to coding style:
 
 - Minimalistic.
