@@ -39,12 +39,12 @@ This is to separate platform specific code from generic code, when coming to por
 - [threads](https://github.com/polymonster/pmtech/blob/master/core/pen/include/threads.h)
 
 **put** contains platform agnostic code using the abstractions provided by pen, it contains the following modules:
-- [audio](https://github.com/polymonster/pmtech/blob/master/core/put/source/audio.h)
+- [audio](https://github.com/polymonster/pmtech/blob/master/core/put/source/audio/audio.h)
 - [camera](https://github.com/polymonster/pmtech/blob/master/core/put/source/camera.h)
 - [debug_render](https://github.com/polymonster/pmtech/blob/master/core/put/source/debug_render.h)
 - [dev_ui](https://github.com/polymonster/pmtech/blob/master/core/put/source/dev_ui.h)
 - [entity component system](https://github.com/polymonster/pmtech/tree/master/core/put/source/ecs)
 - [loader](https://github.com/polymonster/pmtech/blob/master/core/put/source/loader.h)
 - [pmfx](https://github.com/polymonster/pmtech/blob/master/core/put/source/pmfx.h)
-- [physics](https://github.com/polymonster/pmtech/blob/master/core/put/source/physics.h)
+- [physics](https://github.com/polymonster/pmtech/blob/master/core/put/source/physics/physics.h)
 - [volume_generator](https://github.com/polymonster/pmtech/blob/master/core/put/source/volume_generator.h)
