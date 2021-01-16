@@ -214,7 +214,7 @@ ___
 [![linux][1]][4]
 
 ```
-cd examples
+cd pmtech/examples
 pmbuild linux -libs -all
 pmbuild make linux all
 ```
@@ -224,7 +224,7 @@ ___
 [![win32][5]][7]
 
 ```shell
-cd examples
+cd pmtech/examples
 pmbuild win32 -libs -all
 pmbuild make win32 all /p:Platform=x64
 ```
@@ -234,7 +234,7 @@ ___
 [![win32][10]][7]
 
 ```shell
-cd examples
+cd pmtech/examples
 pmbuild win32-vulkan -libs -all
 pmbuild make win32-vulkan all /p:Platform=x64
 ```
@@ -244,7 +244,7 @@ ___
 [![win32][11]][7]
 
 ```shell
-cd examples
+cd pmtech/examples
 pmbuild win32-gl -libs -all
 pmbuild make win32-gl all /p:Platform=x64
 ```
@@ -254,14 +254,14 @@ ___
 [![mac][12]][4]
 
 ```shell
-cd examples
+cd pmtech/examples
 pmbuild ios -libs -all
 pmbuild make ios all
 ```
 
 ### Android on MacOS or win32 from a MinGW terminal
 ```shell
-cd examples
+cd pmtech/examples
 pmbuild android -libs -all
 cd build/android
 open in android studio
@@ -272,9 +272,8 @@ open in android studio
 Make sure to setup emsdk_env first.
 
 ```shell
-cd examples
-pmbuild <win32/mac/linux> -libs
-pmbuild web -all
+cd pmtech/examples
+pmbuild web -all -libs
 pmbuild make web all
 ```
 
