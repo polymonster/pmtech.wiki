@@ -29,6 +29,15 @@ pmtech only needs minimal external dependencies, just a c++ compiler and python3
 
 Users who want to use OpenGL or Vulkan require [vcredist 2013](https://www.microsoft.com/en-gb/download/details.aspx?id=40784) for the glsl/spirv validator.
 
+**Note for Windows users, if you see this message during the build:**
+
+```shell
+"Cannot find 'vcvarsall.exe'"
+"Please enter the full path to the vc installation directory containing vcvarsall.exe"
+```
+
+You must have Visual Studio 2017 or 2019 installed, pmbuild will try and find visual studio installations and select the latest version of visual studio and windows sdk by default.
+
 ## macOS / iOS
 
 [Xcode](https://itunes.apple.com/gb/app/xcode/id497799835?mt=12), clang or gcc.
@@ -140,19 +149,19 @@ When running `pmbuild make` you will be using a platform specific toolchain so c
 pmbuild make <profile> -help
 ```
 
-## Examples
+### Make Toolchain Examples
 
-### msbuild
+#### msbuild
 ```
 pmbuild make win32 all /p:Platform=x64 /p:Configuration=Release
 ```
 
-### xcodebuild
+#### xcodebuild
 ```
 pmbuild make mac all -Configuration=Release
 ```
 
-### make/emmake
+#### make/emmake
 ```
 pmbuild make linux all config=release
 ```
@@ -165,7 +174,7 @@ You can run and launch the example tests as follows:
 pmbuild make <profile> all -test
 ```
 
-## Examples 
+## Builds
 
 ### macOS for Xcode with Metal  
 [![mac][3]][4]
@@ -173,8 +182,7 @@ pmbuild make <profile> all -test
 ```
 cd pmtech/examples
 pmbuild mac -libs -all
-cd build/osx
-open examples_osx.xcworkspace
+pmbuild make mac all 
 ```
 ___
 
@@ -184,19 +192,7 @@ ___
 ```
 cd pmtech/examples
 pmbuild mac-gl -libs -all
-cd build/osx
-open examples_osx.xcworkspace
-```
-___
-
-### macOS with makefiles
-[![mac][2]][4]
-
-```shell
-cd examples
-pmbuild mac-ci -libs -all
-cd build/osx
-make config=release
+pmbuild mac-gl all
 ```
 ___
 
@@ -206,8 +202,7 @@ ___
 ```
 cd examples
 pmbuild linux -libs -all
-cd build/linux
-make config=release
+pmbuild make linux all
 ```
 ___
 
@@ -217,6 +212,7 @@ ___
 ```shell
 cd examples
 pmbuild win32 -libs -all
+pmbuild make win32 all /p:Platform=x64
 ```
 ___
 
@@ -226,6 +222,7 @@ ___
 ```shell
 cd examples
 pmbuild win32-vulkan -libs -all
+pmbuild make win32-vulkan all /p:Platform=x64
 ```
 ___
 
@@ -235,17 +232,9 @@ ___
 ```shell
 cd examples
 pmbuild win32-gl -libs -all
+pmbuild make win32-gl all /p:Platform=x64
 ```
 ___
-
-**Note for Windows users, if you see this message during the build:**
-
-```shell
-"Cannot find 'vcvarsall.exe'"
-"Please enter the full path to the vc installation directory containing vcvarsall.exe"
-```
-
-You must have Visual Studio 2017 or 2019 installed, pmbuild will try and find visual studio installations and select the latest version of visual studio and windows sdk by default.
 
 ### iOS with Metal on macOS
 [![mac][12]][4]
@@ -253,8 +242,7 @@ You must have Visual Studio 2017 or 2019 installed, pmbuild will try and find vi
 ```shell
 cd examples
 pmbuild ios -libs -all
-cd build/ios
-open examples.xcworkspace
+pmbuild make ios all
 ```
 
 ### Android on MacOS or win32 from a MinGW terminal
@@ -273,8 +261,7 @@ Make sure to setup emsdk_env first.
 cd examples
 pmbuild <win32/mac/linux> -libs
 pmbuild web -all
-cd build/web
-emmake make 
+pmbuild make web all
 ```
 
 ## Building Tools
