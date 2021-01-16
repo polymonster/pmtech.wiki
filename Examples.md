@@ -179,15 +179,7 @@ Loads and renders different texture formats which have been exported using textu
 
 [source code](https://github.com/polymonster/pmtech/blob/master/examples/code/rasterizer_state/rasterizer_state.cpp)
 
-![Rasterizer State](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rasterizer-state.png)
-
-Renders some cube meshes with different raster states: back-face, front-face and no-face culling plus wireframe fill mode to test rasteriser state across different platforms.
-
-### Rasterizer State
-
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/rasterizer_state/rasterizer_state.cpp)
-
-![Rasterizer State](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/rasterizer-state.png)
+![Rasterizer State](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/rasterizer_state.jpg)
 
 Renders some cube meshes with different raster states: back-face, front-face and no-face culling plus wireframe fill mode to test rasteriser state across different platforms.
 
