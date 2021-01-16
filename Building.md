@@ -80,9 +80,10 @@ pmtech uses submodules so please ensure to clone recursively:
 git clone https://github.com/polymonster/pmtech.git --recursive
 ```
 
-From time to time submodules may be updated or new ones may be added you can update and init submodules as follows:
+From time to time submodules may be updated or new ones may be added you can update and init submodules as follows from within the pmtech directory:
 
 ```
+cd pmtech
 git submodule update --init --recursive
 ```
 
