@@ -226,18 +226,22 @@ Renders a simple scene into a render target and automatically generates mip maps
 ### Multiple Render targets
 
 #### Source
-- [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
-- [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
+- [multiple_render_targets.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/multiple_render_targets/multiple_render_targets.cpp)
+- [mrt_example.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/mrt_example.jsn)
 
 ![Multiple Render targets](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/multiple_render_targets.jpg)
+
+Renders a scene to multiple render targets.
 
 ### Single Shadow
 
 #### Source
-- [render_target_mip_maps.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/render_target_mip_maps/render_target_mip_maps.cpp)
-- [render_target_mip_mapsjsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/render_target_mip_maps.jsn)
+- [single_shadow.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/single_shadow/single_shadow.cpp)
+- [shadows.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/shadows.jsn)
 
 ![Single Shadow](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/single_shadow.jpg)
+
+Sets up a simple single shadow map scene.
 
 ### Play Sound
 
@@ -347,7 +351,7 @@ Uses vertex stream out (d3d) or transform feedback (opengl) to demonstrate how t
 - [common.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/common.jsn)
 - [editor_renderer.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/editor_renderer.jsn)
 - [deferred_renderer.jsn](https://github.com/polymonster/pmtech/blob/master/assets/configs/deferred_renderer.jsn)
-- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
+- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx/pmfx.h)
 - [forward_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/forward_render.pmfx)
 - [deferred_render.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/deferred_render.pmfx)
 
@@ -361,7 +365,7 @@ The sample can render entities in the component entity system with 100 lights in
 - [post_process.pmfx](https://github.com/polymonster/pmtech/blob/master/assets/shaders/post_process.pmfx)
 - [pp_demo.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/configs/pp_demo.jsn)
 - [post_processing.cpp](https://github.com/polymonster/pmtech/blob/master/examples/code/post_processing/post_processing.cpp)
-- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx.h)
+- [pmfx.h](https://github.com/polymonster/pmtech/blob/master/source/put/source/pmfx/pmfx.h)
 
 [![Post Processing](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/post-pro.gif)](https://github.com/polymonster/pmtech/blob/master/examples/code/post_processing/post_processing.cpp)
 
