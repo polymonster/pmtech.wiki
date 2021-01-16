@@ -143,7 +143,7 @@ To support this behaviour on platforms which do not natively support it a ring b
 
 ### Input
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/input/input_example.cpp)
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/input_example/input_example.cpp)
 
 ![Input](https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/input.gif)
 
@@ -151,7 +151,7 @@ Demonstrates how to obtain data from input devices, it displays keyboard, mouse 
 
 ### ImGui
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/imgui/imgui_example.cpp)
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/imgui_example/imgui_example.cpp)
 
 ![Debug Text](https://github.com/polymonster/polymonster.github.io/raw/master/assets/demos/imgui.png)
 
