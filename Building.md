@@ -70,7 +70,7 @@ If you want to target Vulkan please ensure you have the [Vulkan SDK](https://www
 
 ## Web Assembly
 
-If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org).
+If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org) for your desired platform.
 
 # Cloning
 
