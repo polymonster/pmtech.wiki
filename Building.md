@@ -289,9 +289,10 @@ emmake make
 
 ## Building Tools
 
-pmtech contains a tools project which contains a mesh optimised and a graphical editor, to build these use the same process as building the examples but instead navigate to `pmtech/tools`:
+pmtech contains a tools project which contains a graphical editor, to build these tools use the same process as building the examples but instead navigate to `pmtech/tools`:
 
 ```
+cd pmtech/tools
 pmbuild <profile>-editor
 ```
 
