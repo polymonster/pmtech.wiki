@@ -17,6 +17,7 @@ To build pmtech for different platforms [pmbuild](https://github.com/polymonster
 2. [Building Examples](https://github.com/polymonster/pmtech/wiki/Building#building-examples)
 3. [Building Tools](https://github.com/polymonster/pmtech/wiki/Building#building-tools)
 4. [Live Coding](https://github.com/polymonster/pmtech/wiki/Building#live-coding)
+5. [Builds](https://github.com/polymonster/pmtech/wiki/Building#builds)
 
 # Prerequisites
 
@@ -174,7 +175,20 @@ You can run and launch the example tests as follows:
 pmbuild make <profile> all -test
 ```
 
-## Builds
+## Building Tools
+
+pmtech contains a tools project which contains a graphical editor, to build these tools use the same process as building the examples but instead navigate to `pmtech/tools`:
+
+```
+cd pmtech/tools
+pmbuild <profile>-editor
+```
+
+## Live coding with dynamically reloaded c++
+
+From within the pmtech tools solution or workspace, build and run pmtech_editor. Edit code in live_lib.cpp and then build the live_lib project inside the tools solution. Code changes will be dynamically reloaded for rapid development.
+
+# Builds
 
 ### macOS for Xcode with Metal  
 [![mac][3]][4]
@@ -263,19 +277,6 @@ pmbuild <win32/mac/linux> -libs
 pmbuild web -all
 pmbuild make web all
 ```
-
-## Building Tools
-
-pmtech contains a tools project which contains a graphical editor, to build these tools use the same process as building the examples but instead navigate to `pmtech/tools`:
-
-```
-cd pmtech/tools
-pmbuild <profile>-editor
-```
-
-## Live coding with dynamically reloaded c++
-
-From within the pmtech tools solution or workspace, build and run pmtech_editor. Edit code in live_lib.cpp and then build the live_lib project inside the tools solution. Code changes will be dynamically reloaded for rapid development.
 
 
 
