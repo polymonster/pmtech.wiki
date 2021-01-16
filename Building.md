@@ -53,6 +53,7 @@ brew install python3
 ## Linux
 
 ```
+sudo apt install make
 sudo apt-get install python3
 sudo apt-get install libglew-dev
 sudo apt-get install gcc-7 g++-7
