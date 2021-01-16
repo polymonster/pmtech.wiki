@@ -11,13 +11,12 @@
 [11]: https://ci.appveyor.com/api/projects/status/gff2joyg6h6jj72p?svg=true
 [12]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
 
-To build pmtech for different platforms pmbuild is used to generate projects/makefiles, game ready data and also build code from the command line. pmbuild originated in pmtech but has since moved to it's own repository which contains more detailed documentation.
+To build pmtech for different platforms [pmbuild](https://github.com/polymonster/pmbuild) is used to generate projects/makefiles, game ready data and also build code from the command line. pmbuild originated in pmtech but has since moved to it's own repository which contains more detailed [documentation](https://github.com/polymonster/pmbuild). You can run pmbuild from the pmtech directory, or if you add the pmtech directory to your path this will allow you to simply run `pmbuild`.
 
-1. Prerequisites
-2. Setup pmbuild
-3. Building Examples
-4. Building Tools
-5. Live coding with dynamically reloaded c++
+1. [Prerequisites](https://github.com/polymonster/pmtech/wiki/Building#prerequisites)
+2. [Building Examples](https://github.com/polymonster/pmtech/wiki/Building#building-examples)
+3. [Building Tools](https://github.com/polymonster/pmtech/wiki/Building#building-tools)
+4. [Live Coding](https://github.com/polymonster/pmtech/wiki/Building#live-coding)
 
 # Prerequisites
 
@@ -63,10 +62,6 @@ If you want to target Vulkan please ensure you have the vulkan sdk installed and
 ## Web Assembly
 
 If you want to target Web Assembly you will need to install and configure the Emscripten SDK.
-
-# Setup pmbuild
-
-You can run pmbuild from the pmtech directory, or if you add the pmtech directory to your path this will allow you to simply run `pmbuild`
 
 # Building Examples
 
