@@ -14,13 +14,15 @@ Other key points to coding style:
 - Prefer pure functions.
 - Limited use of dynamic polymorphism.
 - Multithreaded systems using command buffers to communicate.
-- Avoid over engineering.
 
 ### Navigating the source
 
 pmtech is split into 2 static libraries, **pen** and **put**
 
-This is to separate platform specific code from generic code, when coming to port a platform it is only necessary to ensure **pen** compiles and then everything in **put** comes along for the ride. 
+Browsing the header files of these libraries and using the [examples](https://github.com/polymonster/pmtech/wiki/Examples) as a guide should hopefully provide decent enough documentation to get started:
+
+- [pen](https://github.com/polymonster/pmtech/tree/master/core/pen/include)
+- [put](https://github.com/polymonster/pmtech/tree/master/core/put/source)
 
 **pen** contains platform specific code and abstractions for the following:
 - [console](https://github.com/polymonster/pmtech/blob/master/core/pen/include/console.h)
