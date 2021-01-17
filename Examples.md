@@ -34,6 +34,7 @@ You can check out the live WebAssembly/WebGL examples [here](https://www.polymon
 28. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
 29. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
 30. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
+30. [Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#cubemap)
 31. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
 32. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
 33. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
@@ -312,6 +313,15 @@ Demonstrates variable number of shadow maps via texture arrays. Orthogonal direc
 ![Volume Texture](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/volume_texture.jpg)
 
 Procedurally creates a 3D volume texture and renders it using ray marching.
+
+### Cubemap
+
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/cubemap/cubemap.cpp)
+[export.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/cubemap/export.jsn)
+
+![Cubemap](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/cubemap.jpg)
+
+Loads and renders a Cubemap from a dds file, the dds file is generated through pmbuild using an `export.jsn` file to specify how to pack individual images into a cubemap.
 
 ### Instancing
 
