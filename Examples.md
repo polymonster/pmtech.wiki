@@ -316,12 +316,12 @@ Procedurally creates a 3D volume texture and renders it using ray marching.
 
 ### Cubemap
 
-[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/cubemap/cubemap.cpp)
-[export.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/cubemap/export.jsn)
+[source code](https://github.com/polymonster/pmtech/blob/master/examples/code/cubemap/cubemap.cpp). 
+[export.jsn](https://github.com/polymonster/pmtech/blob/master/examples/assets/textures/cubemap/export.jsn). 
 
 ![Cubemap](https://github.com/polymonster/pmtech/blob/master/examples/test_reference/cubemap.jpg)
 
-Loads and renders a Cubemap from a dds file, the dds file is generated through pmbuild using an `export.jsn` file to specify how to pack individual images into a cubemap.
+Loads and renders a cubemap from a dds file, the dds file is generated through pmbuild using an `export.jsn` file to specify how to pack individual images into a cubemap.
 
 ### Instancing
 
