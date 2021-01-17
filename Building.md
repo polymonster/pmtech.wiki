@@ -143,10 +143,11 @@ profiles:
 
 ## Building projects and data
 
-Choose a build profile you want to build for and on the first run also supply `-libs` this will build third party library dependencies from source.
+Choose a build profile you want to build for and on the first run build `-libs` first this will build third party library dependencies from source.
 
 ```
-pmbuild <profile> -libs -all
+pmbuild <profile> -libs
+pmbuild <profile> -all
 ```
 
 After the first time building you should not need to supply `-libs` again unless the libraries need updating. 
@@ -212,7 +213,8 @@ From within the pmtech tools solution or workspace, build and run pmtech_editor.
 
 ```
 cd pmtech/examples
-pmbuild mac -libs -all
+pmbuild mac -libs
+pmbuild mac -all
 pmbuild make mac all 
 ```
 ___
@@ -222,8 +224,9 @@ ___
 
 ```
 cd pmtech/examples
-pmbuild mac-gl -libs -all
-pmbuild mac-gl all
+pmbuild mac-gl -libs
+pmbuild mac-gl -all
+pmbuild make mac-gl all
 ```
 ___
 
@@ -232,7 +235,8 @@ ___
 
 ```
 cd pmtech/examples
-pmbuild linux -libs -all
+pmbuild linux -libs
+pmbuild linux -all
 pmbuild make linux all
 ```
 ___
@@ -242,7 +246,8 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild win32 -libs -all
+pmbuild win32 -libs
+pmbuild win32 -all
 pmbuild make win32 all /p:Platform=x64
 ```
 ___
@@ -252,7 +257,8 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild win32-vulkan -libs -all
+pmbuild win32-vulkan -libs
+pmbuild win32-vulkan -all
 pmbuild make win32-vulkan all /p:Platform=x64
 ```
 ___
@@ -262,7 +268,8 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild win32-gl -libs -all
+pmbuild win32-gl -libs
+pmbuild win32-gl -all
 pmbuild make win32-gl all /p:Platform=x64
 ```
 ___
@@ -272,14 +279,16 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild ios -libs -all
+pmbuild ios -libs
+pmbuild ios -all
 pmbuild make ios all
 ```
 
 ### Android on MacOS or win32 from a MinGW terminal
 ```shell
 cd pmtech/examples
-pmbuild android -libs -all
+pmbuild android -libs
+pmbuild android -all
 cd build/android
 open in android studio
 ```
@@ -290,7 +299,8 @@ Make sure to setup emsdk_env first.
 
 ```shell
 cd pmtech/examples
-pmbuild web -all -libs
+pmbuild web -libs
+pmbuild web -all
 pmbuild make web all
 ```
 
