@@ -34,21 +34,21 @@ You can check out the live WebAssembly/WebGL examples [here](https://www.polymon
 28. [Complex Rigid Bodies](https://github.com/polymonster/pmtech/wiki/Examples#complex-rigid-bodies)
 29. [Shadow Maps](https://github.com/polymonster/pmtech/wiki/Examples#shadow-maps)
 30. [Volume Texture](https://github.com/polymonster/pmtech/wiki/Examples#volume-texture)
-30. [Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#cubemap)
-31. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
-32. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
-33. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
-34. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
-35. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
-36. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
-37. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
-38. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
-39. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
-40. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
-41. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
-42. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
-43. Compute Demo (work in progress)..
-44. IK (work in progress)..
+31. [Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#cubemap)
+32. [Instancing](https://github.com/polymonster/pmtech/wiki/Examples#instancing)
+33. [Skinning](https://github.com/polymonster/pmtech/wiki/Examples#skinning)
+34. [Vertex Stream Out](https://github.com/polymonster/pmtech/wiki/Examples#vertex-stream-out)
+35. [Scriptable Renderer](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-renderer)
+36. [Scriptable Post Processing](https://github.com/polymonster/pmtech/wiki/Examples#scriptable-post-processing)
+37. [Dynamic Cubemap](https://github.com/polymonster/pmtech/wiki/Examples#dynamic-cubemap)
+38. [Signed Distance Field Shadows](https://github.com/polymonster/pmtech/wiki/Examples#signed-distance-field-shadows)
+39. [Subsurface Scattering](https://github.com/polymonster/pmtech/wiki/Examples#subsurface-scattering)
+40. [Entities](https://github.com/polymonster/pmtech/wiki/Examples#entities)
+41. [Area Lights](https://github.com/polymonster/pmtech/wiki/Examples#area-lights)
+42. [Stencil Shadow Volumes](https://github.com/polymonster/pmtech/wiki/Examples#stencil-shadow-volumes)
+43. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
+44. Compute Demo (work in progress)..
+45. IK (work in progress)..
 
 ### Empty Project
 
