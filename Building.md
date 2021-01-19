@@ -170,6 +170,8 @@ pmbuild make <profile> -help
 
 ### Make Toolchain Examples
 
+You can supply `all` to build all targets in the build directory, or specify a single target.
+
 #### msbuild
 ```
 pmbuild make win32 all /p:Platform=x64 /p:Configuration=Release
@@ -177,7 +179,7 @@ pmbuild make win32 all /p:Platform=x64 /p:Configuration=Release
 
 #### xcodebuild
 ```
-pmbuild make mac all -Configuration=Release
+pmbuild make mac all -configuration Release
 ```
 
 #### make/emmake
@@ -187,11 +189,12 @@ pmbuild make linux all config=release
 
 ## Running Tests
 
-You can run and launch the example tests as follows:
+You can run and launch the example tests again supply `all` to run all tests:
 
 ```
-pmbuild make <profile> all -test
+pmbuild launch <profile> all -test
 ```
+
 
 ## Building Tools
 
