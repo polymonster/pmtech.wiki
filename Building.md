@@ -216,9 +216,9 @@ From within the pmtech tools solution or workspace, build and run pmtech_editor.
 
 ```
 cd pmtech/examples
-pmbuild mac -libs
-pmbuild mac -all
-pmbuild make mac all 
+../pmbuild mac -libs
+../pmbuild mac -all
+../pmbuild make mac all 
 ```
 ___
 
@@ -227,9 +227,9 @@ ___
 
 ```
 cd pmtech/examples
-pmbuild mac-gl -libs
-pmbuild mac-gl -all
-pmbuild make mac-gl all
+../pmbuild mac-gl -libs
+../pmbuild mac-gl -all
+../pmbuild make mac-gl all
 ```
 ___
 
@@ -238,9 +238,9 @@ ___
 
 ```
 cd pmtech/examples
-pmbuild linux -libs
-pmbuild linux -all
-pmbuild make linux all
+../pmbuild linux -libs
+../pmbuild linux -all
+../pmbuild make linux all
 ```
 ___
 
@@ -249,9 +249,9 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild win32 -libs
-pmbuild win32 -all
-pmbuild make win32 all /p:Platform=x64
+../pmbuild win32 -libs
+../pmbuild win32 -all
+../pmbuild make win32 all /p:Platform=x64
 ```
 ___
 
@@ -260,9 +260,9 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild win32-vulkan -libs
-pmbuild win32-vulkan -all
-pmbuild make win32-vulkan all /p:Platform=x64
+../pmbuild win32-vulkan -libs
+../pmbuild win32-vulkan -all
+../pmbuild make win32-vulkan all /p:Platform=x64
 ```
 ___
 
@@ -271,9 +271,9 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild win32-gl -libs
-pmbuild win32-gl -all
-pmbuild make win32-gl all /p:Platform=x64
+../pmbuild win32-gl -libs
+../pmbuild win32-gl -all
+../pmbuild make win32-gl all /p:Platform=x64
 ```
 ___
 
@@ -282,16 +282,16 @@ ___
 
 ```shell
 cd pmtech/examples
-pmbuild ios -libs
-pmbuild ios -all
-pmbuild make ios all
+../pmbuild ios -libs
+../pmbuild ios -all
+../pmbuild make ios all
 ```
 
 ### Android on MacOS or win32 from a MinGW terminal
 ```shell
 cd pmtech/examples
-pmbuild android -libs
-pmbuild android -all
+../pmbuild android -libs
+../pmbuild android -all
 cd build/android
 open in android studio
 ```
@@ -302,9 +302,9 @@ Make sure to setup emsdk_env first.
 
 ```shell
 cd pmtech/examples
-pmbuild web -libs
-pmbuild web -all
-pmbuild make web all
+../pmbuild web -libs
+../pmbuild web -all
+../pmbuild make web all
 ```
 
 
