@@ -287,13 +287,11 @@ cd pmtech/examples
 ../pmbuild make ios all
 ```
 
-### Android on MacOS or win32 from a MinGW terminal
+### Android on MacOS or Windows from a MinGW terminal
 ```shell
 cd pmtech/examples
 ../pmbuild android -libs
 ../pmbuild android -all
-cd build/android
-open in android studio
 ```
 
 ### Web Assembly via Emscripten
