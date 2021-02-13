@@ -90,13 +90,16 @@ git submodule update --init --recursive
 
 # Building Examples
 
-Navigate to the pmtech/examples directory:
+Navigate to the pmtech/examples directory and run `pmbuild` which is located in pmtech's root:
 
 ```
 cd pmtech/examples
+../pmbuild win32 -libs
+../pmbuild win32
+../pmbuild make win32 all
 ```
 
-You can see all available pmbuild profiles by running:
+`-libs` is required only on the first time building, it will build bullet physics and a mesh optimiser tool. The above example builds for win32 you can see all available pmbuild profiles by running:
 
 ```
 pmbuild -help
