@@ -49,6 +49,7 @@ You can check out the live WebAssembly/WebGL examples [here](https://www.polymon
 43. [Global Illumination](https://github.com/polymonster/pmtech/wiki/Examples#global-illumination)
 44. Compute Demo (work in progress)..
 45. IK (work in progress)..
+46. Dr. Scientist.
 
 ### Empty Project
 
@@ -458,3 +459,15 @@ This sample also acts a good unit test for the rendering backends and a workout 
 <img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/gi_demo.gif" width="1280" />
 
 Realtime global illumination achieved by rendering shadow maps with colour information and then projecting the shadow map into voxels stored in a 3D texture using a compute shader, mip maps are generated for the the 3D texture and then 3D texture is cone traced in real time to evaluate incoming irradiance. Stochastic sampling is used for the rays that are cone traced which results in a noisy image, temporal AA is used to smooth this out and allow for wider GI distributions. 
+
+
+### Dr. Scientist
+
+<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/gi_demo.gif" width="1280" />
+
+A small game I was working on that is unfinished. It is located in a different [repository](https://github.com/polymonster/dr_scientist) because the assets make it larger to clone and download. It showcases some pmtech features not in any of the other examples and adds new extension functionality including:
+- setup of character animations
+- character controller
+- root motion animation system
+- collectable physics items
+- physics ray casts and sphere casts for kinematic character controller
