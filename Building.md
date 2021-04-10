@@ -214,7 +214,7 @@ From within the pmtech tools solution or workspace, build and run pmtech_editor.
 
 You can include a live loaded dll with your standalone projects by setting up premake5.lua as follows:
 
-```
+```lua
 -- includes pmtech pre-requisites
 dofile "../pmtech/tools/premake/options.lua"
 dofile "../pmtech/tools/premake/globals.lua"
