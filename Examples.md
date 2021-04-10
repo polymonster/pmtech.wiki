@@ -463,7 +463,7 @@ Realtime global illumination achieved by rendering shadow maps with colour infor
 
 ### Dr. Scientist
 
-<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/gi_demo.gif" width="1280" />
+<img src="https://github.com/polymonster/polymonster.github.io/raw/master/assets/gifs/dr_scientist.gif" width="1280" />
 
 A small game I was working on that is unfinished. It is located in a different [repository](https://github.com/polymonster/dr_scientist) because the assets make it larger to clone and download. It showcases some pmtech features not in any of the other examples and adds new extension functionality including:
 - setup of character animations
