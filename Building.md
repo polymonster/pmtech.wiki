@@ -212,6 +212,43 @@ pmbuild <profile>-editor
 
 From within the pmtech tools solution or workspace, build and run pmtech_editor. Edit code in live_lib.cpp and then build the live_lib project inside the tools solution. Code changes will be dynamically reloaded for rapid development.
 
+You can include a live loaded dll with your standalone projects by setting up premake5.lua as follows:
+
+```
+-- includes pmtech pre-requisites
+dofile "../pmtech/tools/premake/options.lua"
+dofile "../pmtech/tools/premake/globals.lua"
+dofile "../pmtech/tools/premake/app_template.lua"
+
+-- solution
+solution ("game_solution_" .. platform_dir)
+    location ("build/" .. platform_dir ) 
+    configurations { "Debug", "Release" }
+    startproject "game_name"
+    buildoptions { build_cmd }
+    linkoptions { link_cmd }
+	
+-- pmtech core libs
+dofile "../pmtech/core/pen/project.lua"
+dofile "../pmtech/core/put/project.lua"
+configuration {}
+    includedirs{
+        "."
+    }
+	
+-- pmtech host exe, linking live game dll
+pmtech_dir = "../" -- must switch pmtech dir, this project resides in pmtech/tools
+dofile "../pmtech/tools/pmtech.lua"
+    targetdir ("bin/" .. platform_dir) -- must set the output dir of pmtech binary to the same as our live lib
+	
+-- live lib game dll
+pmtech_dir = "../pmtech/" -- switch pmtech dir back
+create_dll( "game_name", "source", script_path() )
+setup_live_lib("game_name")
+```
+
+Your game code can be placed in the "source" folder and the "game_name" project will be built as a dynamic/shared library.
+
 # Builds
 
 ### macOS for Xcode with Metal  
