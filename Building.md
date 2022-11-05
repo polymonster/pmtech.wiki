@@ -1,16 +1,3 @@
-[1]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/1
-[2]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/2
-[3]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/3
-[4]: https://travis-ci.org/polymonster/pmtech
-[5]: https://ci.appveyor.com/api/projects/status/5n3aguiq1ppjrhws?svg=true 
-[6]: https://ci.appveyor.com/api/projects/status/9vecuh6cvoq1anuv?svg=true 
-[7]: https://ci.appveyor.com/project/polymonster/pmtech
-[8]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/5
-[9]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/6
-[10]: https://ci.appveyor.com/api/projects/status/x2k1auhbqivo7ugk?svg=true
-[11]: https://ci.appveyor.com/api/projects/status/gff2joyg6h6jj72p?svg=true
-[12]: https://travis-matrix-badges.herokuapp.com/repos/polymonster/pmtech/branches/master/4
-
 To build pmtech for different platforms [pmbuild](https://github.com/polymonster/pmbuild) is used to generate projects/makefiles, game ready data and also build code from the command line. pmbuild originated in pmtech but has since moved to it's own repository which contains more detailed [documentation](https://github.com/polymonster/pmbuild). You can run pmbuild from the pmtech directory, or if you add the pmtech directory to your path this will allow you to simply run `pmbuild`.
 
 1. [Prerequisites](https://github.com/polymonster/pmtech/wiki/Building#prerequisites)
@@ -251,9 +238,10 @@ Your game code can be placed in the "source" folder and the "game_name" project 
 
 # Builds
 
-### macOS for Xcode with Metal  
-[![mac][3]][4]
+[![build](https://github.com/polymonster/pmtech/actions/workflows/build.yaml/badge.svg)](https://github.com/polymonster/pmtech/actions/workflows/build.yaml) 
+[![tests](https://github.com/polymonster/pmtech/actions/workflows/tests.yaml/badge.svg)](https://github.com/polymonster/pmtech/actions/workflows/tests.yaml) 
 
+### macOS for Xcode with Metal.  
 ```
 cd pmtech/examples
 ../pmbuild mac -libs
@@ -262,9 +250,7 @@ cd pmtech/examples
 ```
 ___
 
-### macOS for Xcode with OpenGL  
-[![mac][2]][4]
-
+### macOS for Xcode with OpenGL. 
 ```
 cd pmtech/examples
 ../pmbuild mac-gl -libs
@@ -273,9 +259,7 @@ cd pmtech/examples
 ```
 ___
 
-### Linux with makefiles and OpenGL  
-[![linux][1]][4]
-
+### Linux with makefiles and OpenGL.  
 ```
 cd pmtech/examples
 ../pmbuild linux -libs
@@ -285,8 +269,6 @@ cd pmtech/examples
 ___
 
 ### Windows for Visual Studio with Direct3D11.  
-[![win32][5]][7]
-
 ```shell
 cd pmtech/examples
 ../pmbuild win32 -libs
@@ -296,8 +278,6 @@ cd pmtech/examples
 ___
 
 ### Windows for Visual Studio with Vulkan.  
-[![win32][10]][7]
-
 ```shell
 cd pmtech/examples
 ../pmbuild win32-vulkan -libs
@@ -307,8 +287,6 @@ cd pmtech/examples
 ___
 
 ### Windows for Visual Studio with OpenGL.  
-[![win32][11]][7]
-
 ```shell
 cd pmtech/examples
 ../pmbuild win32-gl -libs
@@ -317,9 +295,7 @@ cd pmtech/examples
 ```
 ___
 
-### iOS with Metal on macOS
-[![mac][12]][4]
-
+### iOS with Metal on macOS.  
 ```shell
 cd pmtech/examples
 ../pmbuild ios -libs
@@ -327,7 +303,7 @@ cd pmtech/examples
 ../pmbuild make ios all
 ```
 
-### Android on MacOS or Windows from a MinGW terminal
+### Android on MacOS or Windows from a MinGW terminal.  
 ```shell
 cd pmtech/examples
 ../pmbuild android -libs
