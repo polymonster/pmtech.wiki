@@ -60,6 +60,12 @@ If you want to target Vulkan please ensure you have the [Vulkan SDK](https://www
 
 If you want to target Web Assembly you will need to install and configure the [Emscripten SDK](https://emscripten.org) for your desired platform.
 
+```text
+emsdk install latest
+emsdk activate latest
+source ./emsdk_env.sh
+```
+
 # Cloning
 
 pmtech uses submodules so please ensure to clone recursively:
