@@ -196,9 +196,31 @@ pmbuild launch <profile> all -test
 
 pmtech contains a tools project which contains a graphical editor, to build these tools use the same process as building the examples but instead navigate to `pmtech/tools`:
 
+### macOS
+
 ```
 cd pmtech/tools
-pmbuild <profile>-editor
+pmbuild mac-editor -libs
+pmbuild mac-editor
+pmbuild make mac-editor all
+```
+
+### Windows
+
+```
+cd pmtech/tools
+pmbuild win32-editor -libs
+pmbuild win32-editor
+pmbuild make win32-editor all
+```
+
+### Linux
+
+```
+cd pmtech/tools
+pmbuild linux-editor -libs
+pmbuild linux-editor
+pmbuild make linux-editor all
 ```
 
 ## Live coding with dynamically reloaded c++
